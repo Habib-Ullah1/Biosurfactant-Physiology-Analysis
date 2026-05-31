@@ -34,8 +34,8 @@ strain_class <- summary %>%
     mean_all         = mean(max_delta_gamma_OD, na.rm=TRUE),
     max_at_4C        = max(max_delta_gamma_OD[temperature=="4C"],  na.rm=TRUE),
     max_at_30C       = max(max_delta_gamma_OD[temperature=="30C"], na.rm=TRUE),
-    max_AUC_4C       = max(AUC_delta_gamma_OD[temperature=="4C"],  na.rm=TRUE),
-    max_AUC_30C      = max(AUC_delta_gamma_OD[temperature=="30C"], na.rm=TRUE),
+    max_AUC_4C       = max(AUC_delta_gamma_OD[temperature=="4C"  & salinity_m==0], na.rm=TRUE),
+    max_AUC_30C      = max(AUC_delta_gamma_OD[temperature=="30C" & salinity_m==0], na.rm=TRUE),
     n_conditions     = n(),
     .groups="drop"
   ) %>%
