@@ -1,4 +1,4 @@
-"temperature","rho","n","p_value"
-"4C",-0.3468,23,0.1054
-"15C",-0.748,23,1e-04
-"30C",-0.4101,23,0.0531
+"temperature","rho","n","p_value","definition"
+"4C",-0.4247,21,0.055,"time-course mean delta-gamma/OD vs time-course mean OD"
+"15C",-0.8247,21,4.257e-06,"time-course mean delta-gamma/OD vs time-course mean OD"
+"30C",-0.5468,21,0.01032,"time-course mean delta-gamma/OD vs time-course mean OD"

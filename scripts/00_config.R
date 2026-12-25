@@ -96,16 +96,19 @@ STRAIN_META <- data.frame(
     rep(NA, 5)
   ),
   has_lipopeptide_bgc = c(
-    TRUE,  TRUE,  TRUE,  TRUE,  TRUE,   # A1-A5: Lichenysin/Surfactin
+    TRUE,  TRUE,  TRUE,  TRUE,  TRUE,   # A1-A5: surfactin-family BGC
     FALSE, FALSE, TRUE,  TRUE,  FALSE,  # A6-A10
     FALSE, TRUE,  FALSE, TRUE,          # A11-A14
     FALSE, FALSE, FALSE,                # L1-L3: no lipopeptide BGC
     NA, NA, NA, NA, NA                  # no WGS
   ),
   bgc_type_lipopeptide = c(
-    "Lichenysin", "Surfactin",  "Lichenysin", "Lichenysin", "Lichenysin",
-    NA,           NA,           "Lichenysin", "Lichenysin", NA,
-    NA,           "Lichenysin", NA,           "Lichenysin",
+    # 2026 reanalysis: the cluster carried by all nine producers is one
+    # surfactin-family cluster (pumilacidin-type [Ile7] surfactin). The earlier
+    # Lichenysin/Surfactin split was an annotation artefact.
+    "Surfactin-family", "Surfactin-family", "Surfactin-family", "Surfactin-family", "Surfactin-family",
+    NA,                 NA,                 "Surfactin-family", "Surfactin-family", NA,
+    NA,                 "Surfactin-family", NA,                 "Surfactin-family",
     NA,           NA,           NA,
     NA, NA, NA, NA, NA
   ),

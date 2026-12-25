@@ -130,9 +130,11 @@ message("First few rows:")
 print(head(stress_genes))
 
 # -----------------------------------------------------------------------------
-# 6. Surfactin vs Lichenysin producers
+# 6. Lipopeptide producers. NOTE: the 2026 reanalysis found a single
+#    surfactin-family cluster, so the former Surfactin vs Lichenysin split
+#    is obsolete and module06_lipopeptide_comparison.csv is superseded.
 # -----------------------------------------------------------------------------
-message("\n--- Surfactin vs Lichenysin producers ---")
+message("\n--- Lipopeptide producers (single surfactin-family cluster) ---")
 
 lipopeptide_comp <- gp_data %>%
   filter(!is.na(bgc_type_lipopeptide)) %>%
@@ -147,7 +149,7 @@ lipopeptide_comp <- gp_data %>%
   ) %>%
   mutate(across(where(is.numeric),~round(.,2)))
 
-message("Surfactin vs Lichenysin comparison:")
+message("Lipopeptide producer comparison (superseded, see docs/DATA_NOTES.md):")
 print(lipopeptide_comp)
 save_table(lipopeptide_comp,"module06_lipopeptide_comparison",dir=TABLES_MAIN)
 
@@ -201,7 +203,7 @@ message("\nBuilding figures...")
 p_bgc <- gp_data %>%
   filter(!is.na(has_lipopeptide_bgc), !is.na(max_dg_OD_4C)) %>%
   mutate(bgc_label=if_else(has_lipopeptide_bgc,
-                            "BGC-positive\n(Lichenysin/Surfactin)",
+                            "BGC-positive\n(Surfactin-family)",
                             "BGC-negative")) %>%
   ggplot(aes(x=bgc_label, y=max_dg_OD_4C, colour=bgc_label)) +
   geom_boxplot(aes(fill=bgc_label), alpha=0.15, outlier.shape=NA,
@@ -210,9 +212,9 @@ p_bgc <- gp_data %>%
   ggrepel::geom_text_repel(aes(label=strain), size=2.2,
                             max.overlaps=10, segment.size=0.3,
                             segment.colour="grey70") +
-  scale_colour_manual(values=c("BGC-positive\n(Lichenysin/Surfactin)"="#1D9E75",
+  scale_colour_manual(values=c("BGC-positive\n(Surfactin-family)"="#1D9E75",
                                 "BGC-negative"="#D85A30"), guide="none") +
-  scale_fill_manual(values=c("BGC-positive\n(Lichenysin/Surfactin)"="#1D9E75",
+  scale_fill_manual(values=c("BGC-positive\n(Surfactin-family)"="#1D9E75",
                               "BGC-negative"="#D85A30"), guide="none") +
   scale_y_continuous(labels=scales::comma) +
   annotate("text", x=1.5, y=max(gp_data$max_dg_OD_4C,na.rm=TRUE)*0.95,
@@ -250,7 +252,7 @@ p_bgc <- gp_data %>%
                        " r=",round(r_rb,3))) +
   THEME_PUB
 
-# Fig B: Surfactin vs Lichenysin
+# Fig B: lipopeptide producers (superseded split, see docs/DATA_NOTES.md)
 p_lipopeptide <- gp_data %>%
   filter(!is.na(bgc_type_lipopeptide), !is.na(max_dg_OD_4C)) %>%
   ggplot(aes(x=bgc_type_lipopeptide, y=max_dg_OD_4C,
@@ -261,12 +263,12 @@ p_lipopeptide <- gp_data %>%
   geom_text_repel(aes(label=strain), size=2.2, max.overlaps=10,
                   segment.size=0.3, segment.colour="grey70") +
   scale_colour_manual(values=c("Surfactin"="#534AB7",
-                                "Lichenysin"="#1D9E75"), guide="none") +
+                                "Surfactin-family"="#1D9E75"), guide="none") +
   scale_fill_manual(values=c("Surfactin"="#534AB7",
-                              "Lichenysin"="#1D9E75"), guide="none") +
+                              "Surfactin-family"="#1D9E75"), guide="none") +
   scale_y_continuous(labels=scales::comma) +
   labs(x="Lipopeptide type", y="Max(dg/OD) at 4C",
-       title="Surfactin vs Lichenysin producers at 4C",
+       title="Lipopeptide producers at 4C",
        subtitle="SW2C3 is the only Surfactin producer") +
   THEME_PUB
 

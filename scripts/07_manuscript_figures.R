@@ -223,7 +223,7 @@ gp_data <- phys_4C %>%
 p_fig4a <- gp_data %>%
   filter(!is.na(has_lipopeptide_bgc), !is.na(max_dg_OD_4C)) %>%
   mutate(bgc_label=if_else(has_lipopeptide_bgc,
-                            "BGC+\n(Lichenysin/Surfactin)",
+                            "BGC+\n(Surfactin-family)",
                             "BGC-")) %>%
   ggplot(aes(x=bgc_label, y=max_dg_OD_4C, colour=bgc_label)) +
   geom_boxplot(aes(fill=bgc_label), alpha=0.12, outlier.shape=NA,
@@ -231,9 +231,9 @@ p_fig4a <- gp_data %>%
   geom_beeswarm(size=2.5, cex=2.5, alpha=0.85) +
   geom_text_repel(aes(label=strain), size=2.0, max.overlaps=10,
                   segment.size=0.3, segment.colour="grey70") +
-  scale_colour_manual(values=c("BGC+\n(Lichenysin/Surfactin)"="#1D9E75",
+  scale_colour_manual(values=c("BGC+\n(Surfactin-family)"="#1D9E75",
                                 "BGC-"="#D85A30"), guide="none") +
-  scale_fill_manual(values=c("BGC+\n(Lichenysin/Surfactin)"="#1D9E75",
+  scale_fill_manual(values=c("BGC+\n(Surfactin-family)"="#1D9E75",
                               "BGC-"="#D85A30"), guide="none") +
   scale_y_continuous(labels=scales::comma) +
   labs(x="Lipopeptide BGC", y="Max(dg/OD) at 4C",

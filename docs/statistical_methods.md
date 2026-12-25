@@ -104,7 +104,7 @@ Spearman correlation between Max(OD) and Max(Δγ/OD) per temperature was comput
 ## 6. Genomic integration — Module 6
 
 **Lipopeptide BGC vs production**
-Strains were coded as BGC-positive (Lichenysin or Surfactin cluster present and intact, from antiSMASH 7.1.0) or BGC-negative. A Wilcoxon rank-sum test compared Max(Δγ/OD) at 4°C between the two groups. Point-biserial correlation (equivalent to rank-biserial correlation for Wilcoxon) provided the effect size.
+Strains were coded as BGC-positive (surfactin-family cluster present and intact, from antiSMASH 7.1.0) or BGC-negative. A Wilcoxon rank-sum test compared Max(Δγ/OD) at 4°C between the two groups. Point-biserial correlation (equivalent to rank-biserial correlation for Wilcoxon) provided the effect size.
 
 **Spearman correlation: BGC count vs production**
 The total number of BGCs per strain (from WGS pipeline) was correlated with Max(Δγ/OD) at 4°C using Spearman's rho.

@@ -1,16 +1,17 @@
 # Biosurfactant Physiology Analysis
 ### Temperature and salinity effects on biosurfactant production in Qaidam Basin and marine isolates
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![R version](https://img.shields.io/badge/R-%3E%3D4.3.0-blue)](https://www.r-project.org/)
 
 ---
 
 ## Overview
 
-This repository contains the complete statistical analysis pipeline for Chapter 3 of the PhD thesis:
+This repository contains the statistical analysis pipeline behind the manuscript:
 
-> **"Biosurfactant production under combined temperature and salinity stress in Qaidam Basin and marine bacterial isolates: a genotype-phenotype analysis"**
+> **"Biosurfactant production under cold-saline stress is a strain-specific trait independent of phylogeny and biosynthetic gene content"**
+
+It began as the analysis for a thesis chapter. Several of its outputs were superseded by the 2026 reanalysis that the manuscript reports; **read [docs/DATA_NOTES.md](docs/DATA_NOTES.md) before using anything here**, and see `data/processed/strain_id_crosswalk.tsv` to map the laboratory strain names used throughout this repository onto the QB/MR numbering used in the manuscript.
 
 The study investigates whether low temperature enhances biosurfactant production in isolates from the Qaidam Basin (Tibet, China), and whether this effect is modulated by high salinity — testing the hypothesis that cold-adapted biosurfactant production is a specialized ecological adaptation linked to specific biosynthetic gene clusters (BGCs).
 
@@ -61,9 +62,6 @@ The study investigates whether low temperature enhances biosurfactant production
 │   ├── module04_interaction/
 │   ├── module05_classification/
 │   └── module06_genomic/
-├── figures/
-│   ├── main/                               # Fig 1–5 (manuscript)
-│   └── supplementary/                      # Supplementary figures
 ├── tables/
 │   ├── main/                               # Tables 1–3 (manuscript)
 │   └── supplementary/
@@ -85,7 +83,7 @@ The study investigates whether low temperature enhances biosurfactant production
 | 4 | `04_salinity_temperature_interaction.R` | LMM: Temp × Salinity interaction, Bliss Independence | Interaction plots, synergy/antagonism |
 | 5 | `05_strain_classification.R` | Hierarchical clustering, cold stimulation index, OD scatter | Heatmap, cluster assignments |
 | 6 | `06_genomic_integration.R` | BGC presence × Max(Δγ/OD) correlation, stress gene linkage | Genotype-phenotype figures |
-| 7 | `07_manuscript_figures.R` | Assemble all publication-ready multi-panel figures | Fig 1–5 + Supplementary |
+| 7 | `07_manuscript_figures.R` | Assemble the multi-panel figures (written to `figures/`, which is no longer tracked) | PDF and PNG, untracked |
 
 ---
 
@@ -93,7 +91,7 @@ The study investigates whether low temperature enhances biosurfactant production
 
 - **H1 (Cold stimulation):** Mean Δγ/OD at 4°C > 15°C > 30°C across strains (main effect of temperature)
 - **H2 (Salinity modulation):** Cold-stimulation effect is amplified at higher salinity (Temperature × Salinity interaction)
-- **H3 (Strain heterogeneity):** Strains with lipopeptide BGCs (Lichenysin/Surfactin) show significantly higher Max(Δγ/OD) at 4°C vs strains without
+- **H3 (Strain heterogeneity):** Strains with a surfactin-family lipopeptide BGC show significantly higher Max(Δγ/OD) at 4°C vs strains without
 
 ---
 
@@ -141,6 +139,8 @@ To reproduce locally (off-HPC), update the `WGS_RESULTS` path in `scripts/00_con
 
 Raw Excel files (`Temp_experiments20260520.xlsx`, `Salinity_and_Temp_Combined_experiments_data.xlsx`) are not tracked in this repository (unpublished experimental data). The derived `data/processed/master_dataset.csv` is included and sufficient to reproduce all statistical results and figures.
 
+Figure files are no longer kept in this repository. Running the scripts recreates them under `figures/`, which is untracked; the manuscript's own figures are held with the manuscript, not here.
+
 WGS-derived input files (BGC matrix, stress genes, COG profiles) are outputs of the companion pipeline at [WGS-Biosurfactant-Pipeline](https://github.com/Habib-Ullah1/WGS-Biosurfactant-Pipeline).
 
 ---
@@ -148,6 +148,12 @@ WGS-derived input files (BGC matrix, stress genes, COG profiles) are outputs of 
 ## Citation
 
 > [To be updated upon manuscript acceptance]
+
+## License
+
+Not yet chosen. Until a LICENSE file is added, no permissions are granted beyond
+viewing. (An earlier README carried an MIT badge, but no LICENSE file was ever
+committed.)
 
 ---
 

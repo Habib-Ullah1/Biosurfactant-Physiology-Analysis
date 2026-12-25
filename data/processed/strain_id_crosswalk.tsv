@@ -1,0 +1,32 @@
+# Strain identifier crosswalk.
+# thesis_ID    the QB/MR numbering used in the manuscript and its figures
+# strain_phys  the laboratory name used throughout this repository
+# wgs_code     the A/L code used by the companion WGS pipeline
+# lcms_id      the M code used in the LC-MS dataset
+# Blank strain_phys = sequenced but not phenotyped, so absent from this repository.
+thesis_ID	strain_phys	wgs_code	lcms_id	species_GTDB
+MR01			M3	Pseudoalteromonas atlantica
+MR02			—	Pseudoalteromonas sp.
+MR03			—	Sphingobium yanoikuyae
+MR04	SX203	L1	—	Sphingobium sp.
+MR05	KR141	L2	—	Sphingobium sp.
+MR06	KR108	L3	—	Kocuria rosea
+MR07	SX206		—	— (no genome)
+QB01	SW1C-HB20	A1	M10	Bacillus zhangzhouensis
+QB02	M2-3-i9	A9	M13	Bacillus zhangzhouensis
+QB03	SW2C3	A2	M4	Bacillus zhangzhouensis
+QB04	SW1B1	A4	M1+M17	Bacillus zhangzhouensis
+QB05	SW2B2	A5	M6	Bacillus zhangzhouensis
+QB06	4-2C3	A8	M11	Bacillus zhangzhouensis
+QB07	SW4C6	A3	M19	Bacillus zhangzhouensis
+QB08	C8-P4	A14	M8+M9	Bacillus zhangzhouensis
+QB09	SW2BHB1	A12	M18	Bacillus pumilus
+QB10	H5G	A7	M16	Bacillus thuringiensis
+QB11	H5B	A10	M20	Bacillus thuringiensis
+QB12	H2E-10C	A6	M14	Peribacillus frigoritolerans
+QB13	SW2B-HB1	A11	—	Peribacillus sp.
+QB14	4-2A1	A13	M2	Virgibacillus sp.
+QB15	4-2C6		—	— (no genome)
+QB16	SW1B2		—	— (no genome)
+QB17	SW1C2		—	— (no genome)
+QB18	M2-6B2		M5	— (no genome)
