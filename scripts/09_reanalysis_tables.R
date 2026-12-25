@@ -18,9 +18,9 @@
 #       uses the Biosurfactant_reg column of bgc_stress_correlation.tsv.
 #   module06_bgc_count_spearman.csv     - same join problem.
 #
-# The two module06 tables need the companion WGS pipeline's outputs, which are
-# not held in this repository. Set WGS_INPUTS below to a local copy of
-# https://github.com/Habib-Ullah1/WGS-Biosurfactant-Pipeline outputs.
+# The two module06 tables need the companion WGS pipeline's derived tables.
+# These are now kept in this repository under data/wgs_inputs/, so nothing has
+# to be set; WGS_INPUTS can still point elsewhere if you have newer copies.
 # =============================================================================
 
 WGS_INPUTS <- Sys.getenv("WGS_INPUTS", unset = "data/wgs_inputs")

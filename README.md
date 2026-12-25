@@ -51,7 +51,7 @@ The study investigates whether low temperature enhances biosurfactant production
 │   ├── processed/
 │   │   ├── master_dataset.csv              # main tidy dataset (all experiments)
 │   │   └── strain_metadata.csv            # strain × WGS × species × BGC table
-│   └── wgs_inputs/                         # TSVs from WGS pipeline (symlinks on HPC)
+│   └── wgs_inputs/                         # derived tables from the WGS pipeline (tracked)
 │       ├── bgc_type_matrix.tsv
 │       ├── stress_genes_all.tsv
 │       ├── cog_matrix.tsv
@@ -84,6 +84,24 @@ The study investigates whether low temperature enhances biosurfactant production
 | 5 | `05_strain_classification.R` | Hierarchical clustering, cold stimulation index, OD scatter | Heatmap, cluster assignments |
 | 6 | `06_genomic_integration.R` | BGC presence × Max(Δγ/OD) correlation, stress gene linkage | Genotype-phenotype figures |
 | 7 | `07_manuscript_figures.R` | Assemble the multi-panel figures (written to `figures/`, which is no longer tracked) | PDF and PNG, untracked |
+
+| 8 | `08_fix_exp11_days.R` | Correct the exp11 day labels and blank the copied day-9 OD values, then rebuild `summary_metrics.csv` | Corrected `master_dataset.csv` |
+| 9 | `09_reanalysis_tables.R` | Rewrite the four tables whose definitions were superseded (see `docs/DATA_NOTES.md`) | Manuscript versions of those tables |
+
+Run order is 1, 8, 2–7, 9. Script 9 must come last: modules 5 and 6 overwrite
+three of those four tables with their older definitions.
+
+---
+
+## Scope
+
+This repository covers the **physiology analysis only**: surface tension and
+optical density over time, the temperature and salinity models built from them,
+and their integration with the genome-derived BGC and stress-gene counts. The
+LC-MS reanalysis behind the manuscript's lipopeptide identification (molecular
+networking, homologue profiles, adduct correction) was done separately and is
+not included here, nor are the genome assemblies and antiSMASH runs, which come
+from the companion WGS pipeline.
 
 ---
 
@@ -126,12 +144,18 @@ All scripts source `scripts/00_config.R` at the top, which sets all file paths a
 # On IOCAS HPC
 cd /data/habib/Physiology
 Rscript scripts/01_build_master_dataset.R
+Rscript scripts/08_fix_exp11_days.R
 Rscript scripts/02_exploratory_analysis.R
+# ... through 07, then last of all:
+Rscript scripts/09_reanalysis_tables.R
 # ... or submit all at once:
 sbatch jobs/run_analysis.sh
 ```
 
-To reproduce locally (off-HPC), update the `WGS_RESULTS` path in `scripts/00_config.R` to point to local copies of the WGS downstream files.
+To reproduce locally (off-HPC), set `PROJECT_ROOT` in `scripts/00_config.R` to
+your clone, and point `WGS_RESULTS` (and the `WGS_INPUTS` environment variable
+that script 9 reads) at local copies of the companion pipeline's WGS outputs,
+which this repository does not hold.
 
 ---
 
@@ -141,7 +165,31 @@ Raw Excel files (`Temp_experiments20260520.xlsx`, `Salinity_and_Temp_Combined_ex
 
 Figure files are no longer kept in this repository. Running the scripts recreates them under `figures/`, which is untracked; the manuscript's own figures are held with the manuscript, not here.
 
-WGS-derived input files (BGC matrix, stress genes, COG profiles) are outputs of the companion pipeline at [WGS-Biosurfactant-Pipeline](https://github.com/Habib-Ullah1/WGS-Biosurfactant-Pipeline).
+### WGS-derived inputs (included)
+
+Modules 6 and 9 read six small tab-separated tables produced by the companion
+whole-genome pipeline, which is a private repository. The tables themselves are
+included here, under `data/wgs_inputs/`, so both modules run from a clone with
+nothing to configure. They hold counts and genome statistics only, no sequence
+data, and every value in them is reported in the manuscript or its tables.
+
+| file | what it holds |
+|---|---|
+| `bgc_type_matrix.tsv` | per-isolate presence of each BGC class (20 isolates) |
+| `bgc_complete_table.tsv` | one row per predicted BGC region (206 rows) |
+| `stress_genes_all.tsv` | one row per stress-related gene copy (1,405 rows) |
+| `cog_matrix.tsv` | COG category counts and percentages per isolate |
+| `strain_metadata_all21.tsv` | genome statistics: size, GC, contigs, N50, CDS, BGC count, completeness and contamination |
+| `bgc_stress_correlation.tsv` | per-isolate BGC and regulator counts used for Figure 6a |
+
+Three of them still use the pre-reanalysis lipopeptide labels: a `Lichenysin`
+column in `bgc_type_matrix.tsv`, `BGC_lipopeptide_type` in
+`strain_metadata_all21.tsv` and `BGC_key` in `bgc_complete_table.tsv`. The
+corrected identification is a single surfactin-family cluster, and
+`06_genomic_integration.R` relabels it on read, so no output carries the old
+name. See `docs/DATA_NOTES.md`.
+
+The underlying genome assemblies are public under BioProject PRJNA1575365.
 
 ---
 

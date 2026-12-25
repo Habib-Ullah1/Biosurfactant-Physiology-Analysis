@@ -15,9 +15,15 @@ cd /data/habib/Physiology
 
 # Run modules in sequence
 Rscript scripts/01_build_master_dataset.R
+Rscript scripts/08_fix_exp11_days.R          # exp11 day labels; must follow 01
 Rscript scripts/02_exploratory_analysis.R
 Rscript scripts/03_temperature_effects.R
 Rscript scripts/04_salinity_temperature_interaction.R
 Rscript scripts/05_strain_classification.R
 Rscript scripts/06_genomic_integration.R
 Rscript scripts/07_manuscript_figures.R
+
+# Must run last: modules 05 and 06 write four tables whose definitions were
+# superseded, and 09 rewrites them with the ones the manuscript reports.
+export WGS_INPUTS=/data/habib/Physiology/data/wgs_inputs
+Rscript scripts/09_reanalysis_tables.R

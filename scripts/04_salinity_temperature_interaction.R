@@ -111,7 +111,7 @@ if(!any(is.na(c(c4_05,c30_05,c30_15,c4_15)))) {
   message("Bliss results:")
   print(bliss_result %>% mutate(across(where(is.numeric),~round(.,3))))
   message("Synergy summary:")
-  print(bliss_result %>% count(syn_class))
+  print(bliss_result %>% dplyr::count(syn_class))
   save_table(bliss_result,"module04_bliss_synergy",dir=TABLES_MAIN)
 }
 

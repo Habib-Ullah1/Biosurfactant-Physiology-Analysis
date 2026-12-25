@@ -11,19 +11,27 @@ set.seed(2024)
 
 # -----------------------------------------------------------------------------
 # 2. Paths — HPC
-# Change WGS_RESULTS to a local path if running off-HPC
+# WGS-derived inputs now live in this repository, under data/wgs_inputs/
 # -----------------------------------------------------------------------------
 PROJECT_ROOT  <- "/data/habib/Physiology"
 DATA_RAW      <- file.path(PROJECT_ROOT, "data/raw")
 DATA_PROC     <- file.path(PROJECT_ROOT, "data/processed")
 WGS_INPUTS    <- file.path(PROJECT_ROOT, "data/wgs_inputs")
-WGS_RESULTS   <- "/data/habib/WGS/analysis/11_downstream"   # companion pipeline
+WGS_RESULTS   <- WGS_INPUTS   # companion pipeline outputs, now kept in-repo
 
 RESULTS       <- file.path(PROJECT_ROOT, "results")
 FIGS_MAIN     <- file.path(PROJECT_ROOT, "figures/main")
 FIGS_SUPP     <- file.path(PROJECT_ROOT, "figures/supplementary")
 TABLES_MAIN   <- file.path(PROJECT_ROOT, "tables/main")
 TABLES_SUPP   <- file.path(PROJECT_ROOT, "tables/supplementary")
+
+# Create the output folders if they are missing. figures/ and results/ are not
+# tracked in the repository, so a fresh clone has neither.
+for (d in c(RESULTS, FIGS_MAIN, FIGS_SUPP, TABLES_MAIN, TABLES_SUPP,
+            file.path(RESULTS, c("module02_exploratory", "module03_temperature",
+                                 "module04_interaction", "module05_classification",
+                                 "module06_genomic", "logs"))))
+  dir.create(d, recursive = TRUE, showWarnings = FALSE)
 
 # Raw data files
 FILE_TEMP <- file.path(DATA_RAW, "Temp_experiments20260520.xlsx")
@@ -185,7 +193,7 @@ THEME_PUB <- theme_classic(base_size = 11) +
     plot.margin = margin(8, 8, 8, 8, "pt")
   )
 
-# Figure dimensions for Microbiome journal
+# Figure dimensions (two-column journal layout)
 # Single column: 88mm wide; Double column: 180mm wide; Max height: 230mm
 FIG_W_SINGLE <- 88  / 25.4  # inches
 FIG_W_DOUBLE <- 180 / 25.4  # inches

@@ -304,7 +304,7 @@ p_fig4d <- gp_data %>%
   mutate(bgc_label=if_else(has_lipopeptide_bgc,"BGC+","BGC-"),
          CSI_class=factor(CSI_class,
                           levels=c("Cold-stimulated","Neutral","Warm-preferred"))) %>%
-  count(bgc_label, CSI_class) %>%
+  dplyr::count(bgc_label, CSI_class) %>%
   ggplot(aes(x=bgc_label, y=n, fill=CSI_class)) +
   geom_col(position="fill", width=0.6) +
   scale_fill_manual(values=COL_CSI, name="CSI class") +

@@ -102,7 +102,7 @@ prod_summary <- summary %>%
   group_by(strain) %>%
   slice_max(order_by=as.integer(producer_class), n=1, with_ties=FALSE) %>%
   ungroup() %>%
-  count(producer_class)
+  dplyr::count(producer_class)
 message("  Producer classification:")
 print(prod_summary)
 

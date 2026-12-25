@@ -64,9 +64,9 @@ strain_class <- summary %>%
             by=c("strain"="strain_phys"))
 
 message("Producer classification:")
-print(strain_class %>% count(producer_class))
+print(strain_class %>% dplyr::count(producer_class))
 message("\nCSI classification:")
-print(strain_class %>% count(CSI_class))
+print(strain_class %>% dplyr::count(CSI_class))
 message("\nFull strain classification table:")
 print(strain_class %>%
         select(strain,producer_class,CSI_class,max_ever,
@@ -137,7 +137,7 @@ message("\nBuilding figures...")
 
 # Fig A: Producer classification bar chart
 p_producer <- strain_class %>%
-  count(producer_class, environment) %>%
+  dplyr::count(producer_class, environment) %>%
   filter(!is.na(producer_class)) %>%
   ggplot(aes(x=producer_class, y=n, fill=environment)) +
   geom_col(position="stack", width=0.6) +
@@ -273,11 +273,11 @@ save_fig("module05_cold_vs_warm",        p_4v30,     w=FIG_W_SINGLE, h=4, dir=OU
 message("\n=== MODULE 5 SUMMARY ===")
 message("Total strains classified: ", nrow(strain_class))
 message("\nProducer classification:")
-print(strain_class %>% count(producer_class))
+print(strain_class %>% dplyr::count(producer_class))
 message("\nCSI classification:")
-print(strain_class %>% count(CSI_class))
+print(strain_class %>% dplyr::count(CSI_class))
 message("\nClusters (k=3, Ward D2):")
-print(cluster_df %>% count(cluster))
+print(cluster_df %>% dplyr::count(cluster))
 message("\nDecoupling (OD vs production, Spearman rho):")
 print(decoupling %>% select(temperature,rho,p_value))
 message("\n=== MODULE 5 COMPLETE ===\n")

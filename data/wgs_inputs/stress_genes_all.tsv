@@ -1,0 +1,1406 @@
+Isolate	Species	Environment	Category	Gene
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A1	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A1	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A1	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A1	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A1	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A1	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A1	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A1	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A1	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A1	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A1	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A1	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A1	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A1	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A1	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A1	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A1	B. zhangzhouensis	Qaidam	Two-component	cheB
+A1	B. zhangzhouensis	Qaidam	Two-component	cheA
+A1	B. zhangzhouensis	Qaidam	Two-component	cheB
+A1	B. zhangzhouensis	Qaidam	Two-component	cheY
+A1	B. zhangzhouensis	Qaidam	Two-component	cheB
+A1	B. zhangzhouensis	Qaidam	Two-component	cheB
+A1	B. zhangzhouensis	Qaidam	Two-component	phoP
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A1	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A1	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A1	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A1	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A1	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A1	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A1	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A1	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A1	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A1	B. zhangzhouensis	Qaidam	Cold shock	cspC
+A1	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A1	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A1	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A1	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A1	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A1	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A1	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A1	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A1	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A1	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A1	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A1	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A2	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A2	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A2	B. zhangzhouensis	Qaidam	Two-component	phoP
+A2	B. zhangzhouensis	Qaidam	Two-component	cheA
+A2	B. zhangzhouensis	Qaidam	Two-component	cheB
+A2	B. zhangzhouensis	Qaidam	Two-component	cheY
+A2	B. zhangzhouensis	Qaidam	Two-component	cheB
+A2	B. zhangzhouensis	Qaidam	Two-component	cheB
+A2	B. zhangzhouensis	Qaidam	Two-component	cheB
+A2	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A2	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A2	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A2	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A2	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A2	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A2	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A2	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A2	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A2	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A2	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A2	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A2	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A2	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A2	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A2	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A2	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A2	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A2	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A2	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A2	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A2	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A2	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A2	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A2	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A2	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A2	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A2	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A2	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A2	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A2	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A2	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A2	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A2	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A2	B. zhangzhouensis	Qaidam	Cold shock	cspC
+A3	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A3	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A3	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A3	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A3	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A3	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A3	B. zhangzhouensis	Qaidam	Two-component	cheB
+A3	B. zhangzhouensis	Qaidam	Two-component	cheY
+A3	B. zhangzhouensis	Qaidam	Two-component	cheB
+A3	B. zhangzhouensis	Qaidam	Two-component	cheA
+A3	B. zhangzhouensis	Qaidam	Two-component	cheB
+A3	B. zhangzhouensis	Qaidam	Two-component	phoP
+A3	B. zhangzhouensis	Qaidam	Two-component	cheB
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A3	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A3	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A3	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A3	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A3	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A3	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A3	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A3	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A3	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A3	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A3	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A3	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A3	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A3	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A3	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A3	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A3	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A3	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A3	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A3	B. zhangzhouensis	Qaidam	Cold shock	cspC
+A3	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A3	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A3	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A3	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A3	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A3	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A3	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A3	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A3	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A3	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A3	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A4	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A4	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A4	B. zhangzhouensis	Qaidam	Two-component	phoP
+A4	B. zhangzhouensis	Qaidam	Two-component	cheA
+A4	B. zhangzhouensis	Qaidam	Two-component	cheB
+A4	B. zhangzhouensis	Qaidam	Two-component	cheY
+A4	B. zhangzhouensis	Qaidam	Two-component	cheB
+A4	B. zhangzhouensis	Qaidam	Two-component	cheB
+A4	B. zhangzhouensis	Qaidam	Two-component	cheB
+A4	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A4	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A4	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A4	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A4	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A4	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A4	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A4	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A4	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A4	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A4	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A4	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A4	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A4	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A4	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A4	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A4	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A4	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A4	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A4	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A4	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A4	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A4	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A4	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A4	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A4	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A4	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A4	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A4	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A4	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A4	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A4	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A4	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A4	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A4	B. zhangzhouensis	Qaidam	Cold shock	cspC
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A5	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A5	B. zhangzhouensis	Qaidam	Two-component	cheB
+A5	B. zhangzhouensis	Qaidam	Two-component	cheB
+A5	B. zhangzhouensis	Qaidam	Two-component	cheY
+A5	B. zhangzhouensis	Qaidam	Two-component	cheB
+A5	B. zhangzhouensis	Qaidam	Two-component	cheA
+A5	B. zhangzhouensis	Qaidam	Two-component	phoP
+A5	B. zhangzhouensis	Qaidam	Two-component	cheB
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A5	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A5	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A5	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A5	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A5	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A5	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A5	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A5	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A5	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A5	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A5	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A5	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A5	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A5	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A5	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A5	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A5	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A5	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A5	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A5	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A5	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A5	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A5	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A5	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A5	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A5	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A5	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A5	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A5	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A5	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A5	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A5	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A5	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A5	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A5	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A5	B. zhangzhouensis	Qaidam	Cold shock	cspC
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabZ
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	des
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	des
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	des
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabH
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabF
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabI
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	plsX
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	des
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	des
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabZ
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabH
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabH
+A6	P. frigoritolerans	Qaidam	Membrane adaptation	fabZ
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	degS
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	degU
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	degU
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	degS
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	rapA
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	rapA
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	srfAB
+A6	P. frigoritolerans	Qaidam	Biosurfactant regulation	spo0A
+A6	P. frigoritolerans	Qaidam	Oxidative stress	katA
+A6	P. frigoritolerans	Qaidam	Oxidative stress	katA
+A6	P. frigoritolerans	Qaidam	Oxidative stress	sodA
+A6	P. frigoritolerans	Qaidam	Oxidative stress	perR
+A6	P. frigoritolerans	Qaidam	Oxidative stress	ahpC
+A6	P. frigoritolerans	Qaidam	Oxidative stress	ahpC
+A6	P. frigoritolerans	Qaidam	Oxidative stress	ahpF
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	uvrB
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	uvrA
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	recA
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	mutS
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	mutL
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	uvrB
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	mutS
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	lexA
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	lexA
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	uvrA
+A6	P. frigoritolerans	Qaidam	SOS/DNA repair	mutS
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	clpP
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	clpB
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	grpE
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	dnaK
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	dnaJ
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	clpX
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	clpP
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	groES
+A6	P. frigoritolerans	Qaidam	Heat shock/Chaperones	groEL
+A6	P. frigoritolerans	Qaidam	Cold shock	cspC
+A6	P. frigoritolerans	Qaidam	Cold shock	cspA
+A6	P. frigoritolerans	Qaidam	Cold shock	cspL
+A6	P. frigoritolerans	Qaidam	Cold shock	cspB
+A6	P. frigoritolerans	Qaidam	Cold shock	cspR
+A6	P. frigoritolerans	Qaidam	Cold shock	cspL
+A6	P. frigoritolerans	Qaidam	Cold shock	cspL
+A6	P. frigoritolerans	Qaidam	Cold shock	cspL
+A6	P. frigoritolerans	Qaidam	Two-component	cheY
+A6	P. frigoritolerans	Qaidam	Two-component	cheB
+A6	P. frigoritolerans	Qaidam	Two-component	cheA
+A6	P. frigoritolerans	Qaidam	Two-component	phoP
+A6	P. frigoritolerans	Qaidam	Two-component	cheB
+A6	P. frigoritolerans	Qaidam	Two-component	phoP
+A6	P. frigoritolerans	Qaidam	Two-component	cheB
+A6	P. frigoritolerans	Qaidam	Two-component	cheB
+A6	P. frigoritolerans	Qaidam	Two-component	cheB
+A6	P. frigoritolerans	Qaidam	Two-component	cheB
+A6	P. frigoritolerans	Qaidam	Sigma factors	rpoE
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigW
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigX
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigW
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigX
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigW
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigB
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigW
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigX
+A6	P. frigoritolerans	Qaidam	Sigma factors	sigX
+A6	P. frigoritolerans	Qaidam	Osmotic stress	betB
+A6	P. frigoritolerans	Qaidam	Osmotic stress	betB
+A6	P. frigoritolerans	Qaidam	Osmotic stress	opuC
+A6	P. frigoritolerans	Qaidam	Osmotic stress	opuC
+A6	P. frigoritolerans	Qaidam	Osmotic stress	opuC
+A6	P. frigoritolerans	Qaidam	Osmotic stress	opuC
+A6	P. frigoritolerans	Qaidam	Osmotic stress	opuC
+A6	P. frigoritolerans	Qaidam	Osmotic stress	betB
+A6	P. frigoritolerans	Qaidam	Osmotic stress	opuC
+A6	P. frigoritolerans	Qaidam	Osmotic stress	opuA
+A6	P. frigoritolerans	Qaidam	Sporulation	spoIIA
+A6	P. frigoritolerans	Qaidam	Sporulation	spoIIA
+A6	P. frigoritolerans	Qaidam	Sporulation	spoIIE
+A6	P. frigoritolerans	Qaidam	Sporulation	spoVK
+A6	P. frigoritolerans	Qaidam	Sporulation	spo0A
+A7	B. thuringiensis	Qaidam	Osmotic stress	opuB
+A7	B. thuringiensis	Qaidam	Osmotic stress	opuD
+A7	B. thuringiensis	Qaidam	Osmotic stress	proX
+A7	B. thuringiensis	Qaidam	Osmotic stress	proP
+A7	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A7	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A7	B. thuringiensis	Qaidam	Osmotic stress	opuD
+A7	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A7	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A7	B. thuringiensis	Qaidam	Membrane adaptation	fabH
+A7	B. thuringiensis	Qaidam	Membrane adaptation	fabI
+A7	B. thuringiensis	Qaidam	Membrane adaptation	fabF
+A7	B. thuringiensis	Qaidam	Membrane adaptation	fabH
+A7	B. thuringiensis	Qaidam	Membrane adaptation	fabZ
+A7	B. thuringiensis	Qaidam	Membrane adaptation	des
+A7	B. thuringiensis	Qaidam	Membrane adaptation	fabZ
+A7	B. thuringiensis	Qaidam	Membrane adaptation	des
+A7	B. thuringiensis	Qaidam	Membrane adaptation	des
+A7	B. thuringiensis	Qaidam	Membrane adaptation	plsX
+A7	B. thuringiensis	Qaidam	Membrane adaptation	des
+A7	B. thuringiensis	Qaidam	Biosurfactant regulation	rapA
+A7	B. thuringiensis	Qaidam	Biosurfactant regulation	spo0A
+A7	B. thuringiensis	Qaidam	Biosurfactant regulation	rapA
+A7	B. thuringiensis	Qaidam	Biosurfactant regulation	srfAD
+A7	B. thuringiensis	Qaidam	Two-component	cheB
+A7	B. thuringiensis	Qaidam	Two-component	phoP
+A7	B. thuringiensis	Qaidam	Two-component	phoP
+A7	B. thuringiensis	Qaidam	Two-component	cheB
+A7	B. thuringiensis	Qaidam	Two-component	cheB
+A7	B. thuringiensis	Qaidam	Two-component	cheA
+A7	B. thuringiensis	Qaidam	Two-component	cheY
+A7	B. thuringiensis	Qaidam	Two-component	cheB
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpB
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	dnaJ
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	dnaK
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	grpE
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpX
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	groEL
+A7	B. thuringiensis	Qaidam	Heat shock/Chaperones	groES
+A7	B. thuringiensis	Qaidam	Oxidative stress	katA
+A7	B. thuringiensis	Qaidam	Oxidative stress	sodA
+A7	B. thuringiensis	Qaidam	Oxidative stress	katA
+A7	B. thuringiensis	Qaidam	Oxidative stress	sodA
+A7	B. thuringiensis	Qaidam	Oxidative stress	perR
+A7	B. thuringiensis	Qaidam	Oxidative stress	ahpC
+A7	B. thuringiensis	Qaidam	Oxidative stress	ahpF
+A7	B. thuringiensis	Qaidam	Cold shock	cspA
+A7	B. thuringiensis	Qaidam	Cold shock	cspA
+A7	B. thuringiensis	Qaidam	Cold shock	cspD
+A7	B. thuringiensis	Qaidam	Cold shock	cspD
+A7	B. thuringiensis	Qaidam	Cold shock	cspR
+A7	B. thuringiensis	Qaidam	Cold shock	cspD
+A7	B. thuringiensis	Qaidam	Cold shock	cspL
+A7	B. thuringiensis	Qaidam	Cold shock	cspA
+A7	B. thuringiensis	Qaidam	Cold shock	cspC
+A7	B. thuringiensis	Qaidam	Sigma factors	sigB
+A7	B. thuringiensis	Qaidam	Sigma factors	sigW
+A7	B. thuringiensis	Qaidam	Sigma factors	rpoE
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	uvrB
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	uvrA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	mutS
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	lexA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	lexA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	mutS
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	mutL
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	mutS
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	uvrA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	lexA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A7	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A7	B. thuringiensis	Qaidam	Sporulation	spoIIA
+A7	B. thuringiensis	Qaidam	Sporulation	spoIIA
+A7	B. thuringiensis	Qaidam	Sporulation	spo0A
+A7	B. thuringiensis	Qaidam	Sporulation	spoVK
+A7	B. thuringiensis	Qaidam	Sporulation	spoIIE
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A8	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A8	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A8	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A8	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A8	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A8	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A8	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A8	B. zhangzhouensis	Qaidam	Two-component	cheY
+A8	B. zhangzhouensis	Qaidam	Two-component	cheB
+A8	B. zhangzhouensis	Qaidam	Two-component	cheA
+A8	B. zhangzhouensis	Qaidam	Two-component	cheB
+A8	B. zhangzhouensis	Qaidam	Two-component	cheB
+A8	B. zhangzhouensis	Qaidam	Two-component	cheB
+A8	B. zhangzhouensis	Qaidam	Two-component	phoP
+A8	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A8	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A8	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A8	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A8	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A8	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A8	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A8	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A8	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A8	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A8	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A8	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A8	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A8	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A8	B. zhangzhouensis	Qaidam	Cold shock	cspC
+A8	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A8	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A8	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A8	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A8	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A8	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A8	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A8	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A8	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A8	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A8	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A8	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A8	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A8	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A8	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A9	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A9	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A9	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A9	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A9	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A9	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A9	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A9	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A9	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A9	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A9	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A9	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A9	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A9	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A9	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A9	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A9	B. zhangzhouensis	Qaidam	Two-component	cheB
+A9	B. zhangzhouensis	Qaidam	Two-component	cheY
+A9	B. zhangzhouensis	Qaidam	Two-component	cheB
+A9	B. zhangzhouensis	Qaidam	Two-component	cheA
+A9	B. zhangzhouensis	Qaidam	Two-component	cheB
+A9	B. zhangzhouensis	Qaidam	Two-component	cheB
+A9	B. zhangzhouensis	Qaidam	Two-component	phoP
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A9	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A9	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A9	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A9	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A9	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A9	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A9	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A9	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A9	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A9	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A9	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A9	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A9	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A9	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A9	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A9	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A9	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A9	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A9	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A9	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A9	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A9	B. zhangzhouensis	Qaidam	Cold shock	cspC
+A10	B. thuringiensis	Qaidam	Osmotic stress	opuB
+A10	B. thuringiensis	Qaidam	Osmotic stress	proP
+A10	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A10	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A10	B. thuringiensis	Qaidam	Osmotic stress	opuD
+A10	B. thuringiensis	Qaidam	Osmotic stress	proX
+A10	B. thuringiensis	Qaidam	Osmotic stress	opuD
+A10	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A10	B. thuringiensis	Qaidam	Osmotic stress	opuA
+A10	B. thuringiensis	Qaidam	Membrane adaptation	fabH
+A10	B. thuringiensis	Qaidam	Membrane adaptation	fabI
+A10	B. thuringiensis	Qaidam	Membrane adaptation	fabF
+A10	B. thuringiensis	Qaidam	Membrane adaptation	fabH
+A10	B. thuringiensis	Qaidam	Membrane adaptation	des
+A10	B. thuringiensis	Qaidam	Membrane adaptation	fabZ
+A10	B. thuringiensis	Qaidam	Membrane adaptation	fabZ
+A10	B. thuringiensis	Qaidam	Membrane adaptation	des
+A10	B. thuringiensis	Qaidam	Membrane adaptation	des
+A10	B. thuringiensis	Qaidam	Membrane adaptation	plsX
+A10	B. thuringiensis	Qaidam	Membrane adaptation	des
+A10	B. thuringiensis	Qaidam	Biosurfactant regulation	rapA
+A10	B. thuringiensis	Qaidam	Biosurfactant regulation	spo0A
+A10	B. thuringiensis	Qaidam	Biosurfactant regulation	rapA
+A10	B. thuringiensis	Qaidam	Biosurfactant regulation	srfAD
+A10	B. thuringiensis	Qaidam	Two-component	cheB
+A10	B. thuringiensis	Qaidam	Two-component	phoP
+A10	B. thuringiensis	Qaidam	Two-component	phoP
+A10	B. thuringiensis	Qaidam	Two-component	cheB
+A10	B. thuringiensis	Qaidam	Two-component	cheB
+A10	B. thuringiensis	Qaidam	Two-component	cheY
+A10	B. thuringiensis	Qaidam	Two-component	cheA
+A10	B. thuringiensis	Qaidam	Two-component	cheB
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpB
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	dnaJ
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	dnaK
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	grpE
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpX
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	clpP
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	groES
+A10	B. thuringiensis	Qaidam	Heat shock/Chaperones	groEL
+A10	B. thuringiensis	Qaidam	Oxidative stress	katA
+A10	B. thuringiensis	Qaidam	Oxidative stress	katA
+A10	B. thuringiensis	Qaidam	Oxidative stress	sodA
+A10	B. thuringiensis	Qaidam	Oxidative stress	sodA
+A10	B. thuringiensis	Qaidam	Oxidative stress	perR
+A10	B. thuringiensis	Qaidam	Oxidative stress	ahpC
+A10	B. thuringiensis	Qaidam	Oxidative stress	ahpF
+A10	B. thuringiensis	Qaidam	Cold shock	cspA
+A10	B. thuringiensis	Qaidam	Cold shock	cspA
+A10	B. thuringiensis	Qaidam	Cold shock	cspD
+A10	B. thuringiensis	Qaidam	Cold shock	cspD
+A10	B. thuringiensis	Qaidam	Cold shock	cspR
+A10	B. thuringiensis	Qaidam	Cold shock	cspD
+A10	B. thuringiensis	Qaidam	Cold shock	cspL
+A10	B. thuringiensis	Qaidam	Cold shock	cspA
+A10	B. thuringiensis	Qaidam	Cold shock	cspC
+A10	B. thuringiensis	Qaidam	Sigma factors	sigB
+A10	B. thuringiensis	Qaidam	Sigma factors	sigW
+A10	B. thuringiensis	Qaidam	Sigma factors	rpoE
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	uvrB
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	uvrA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	mutS
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	lexA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	lexA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	mutS
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	mutL
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	mutS
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	uvrA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	lexA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A10	B. thuringiensis	Qaidam	SOS/DNA repair	recA
+A10	B. thuringiensis	Qaidam	Sporulation	spoIIA
+A10	B. thuringiensis	Qaidam	Sporulation	spoIIA
+A10	B. thuringiensis	Qaidam	Sporulation	spo0A
+A10	B. thuringiensis	Qaidam	Sporulation	spoVK
+A10	B. thuringiensis	Qaidam	Sporulation	spoIIE
+A11	Peribacillus sp.	Qaidam	Sporulation	spoVK
+A11	Peribacillus sp.	Qaidam	Sporulation	spoIIA
+A11	Peribacillus sp.	Qaidam	Sporulation	spoIIA
+A11	Peribacillus sp.	Qaidam	Sporulation	spo0A
+A11	Peribacillus sp.	Qaidam	Sporulation	spoIIE
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	mutL
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	mutS
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	recA
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	mutS
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	uvrA
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	uvrB
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	lexA
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	lexA
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	mutS
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	uvrA
+A11	Peribacillus sp.	Qaidam	SOS/DNA repair	uvrB
+A11	Peribacillus sp.	Qaidam	Two-component	cheA
+A11	Peribacillus sp.	Qaidam	Two-component	cheB
+A11	Peribacillus sp.	Qaidam	Two-component	cheY
+A11	Peribacillus sp.	Qaidam	Two-component	phoP
+A11	Peribacillus sp.	Qaidam	Two-component	cheB
+A11	Peribacillus sp.	Qaidam	Two-component	cheB
+A11	Peribacillus sp.	Qaidam	Two-component	cheB
+A11	Peribacillus sp.	Qaidam	Two-component	cheB
+A11	Peribacillus sp.	Qaidam	Two-component	cheB
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	plsX
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	fabI
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	fabF
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	fabH
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	des
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	des
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	des
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	fabZ
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	des
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	des
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	fabZ
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	fabH
+A11	Peribacillus sp.	Qaidam	Membrane adaptation	fabF
+A11	Peribacillus sp.	Qaidam	Cold shock	cspA
+A11	Peribacillus sp.	Qaidam	Cold shock	cspC
+A11	Peribacillus sp.	Qaidam	Cold shock	cspB
+A11	Peribacillus sp.	Qaidam	Cold shock	cspL
+A11	Peribacillus sp.	Qaidam	Cold shock	cspL
+A11	Peribacillus sp.	Qaidam	Cold shock	cspR
+A11	Peribacillus sp.	Qaidam	Cold shock	cspL
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	clpB
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	dnaJ
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	dnaK
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	grpE
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	clpX
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	clpP
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	clpP
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	clpP
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	groES
+A11	Peribacillus sp.	Qaidam	Heat shock/Chaperones	groEL
+A11	Peribacillus sp.	Qaidam	Oxidative stress	sodC
+A11	Peribacillus sp.	Qaidam	Oxidative stress	ahpC
+A11	Peribacillus sp.	Qaidam	Oxidative stress	sodA
+A11	Peribacillus sp.	Qaidam	Oxidative stress	katA
+A11	Peribacillus sp.	Qaidam	Oxidative stress	katA
+A11	Peribacillus sp.	Qaidam	Oxidative stress	perR
+A11	Peribacillus sp.	Qaidam	Oxidative stress	ahpF
+A11	Peribacillus sp.	Qaidam	Oxidative stress	ahpC
+A11	Peribacillus sp.	Qaidam	Osmotic stress	betB
+A11	Peribacillus sp.	Qaidam	Osmotic stress	opuC
+A11	Peribacillus sp.	Qaidam	Osmotic stress	opuC
+A11	Peribacillus sp.	Qaidam	Osmotic stress	opuC
+A11	Peribacillus sp.	Qaidam	Osmotic stress	opuC
+A11	Peribacillus sp.	Qaidam	Osmotic stress	opuC
+A11	Peribacillus sp.	Qaidam	Osmotic stress	betB
+A11	Peribacillus sp.	Qaidam	Osmotic stress	opuA
+A11	Peribacillus sp.	Qaidam	Sigma factors	sigX
+A11	Peribacillus sp.	Qaidam	Sigma factors	rpoE
+A11	Peribacillus sp.	Qaidam	Sigma factors	sigW
+A11	Peribacillus sp.	Qaidam	Sigma factors	sigW
+A11	Peribacillus sp.	Qaidam	Sigma factors	sigX
+A11	Peribacillus sp.	Qaidam	Sigma factors	sigB
+A11	Peribacillus sp.	Qaidam	Biosurfactant regulation	spo0A
+A11	Peribacillus sp.	Qaidam	Biosurfactant regulation	rapA
+A11	Peribacillus sp.	Qaidam	Biosurfactant regulation	degU
+A11	Peribacillus sp.	Qaidam	Biosurfactant regulation	degS
+A11	Peribacillus sp.	Qaidam	Biosurfactant regulation	rapA
+A11	Peribacillus sp.	Qaidam	Biosurfactant regulation	srfAB
+A12	B. pumilus	Qaidam	Biosurfactant regulation	comA
+A12	B. pumilus	Qaidam	Biosurfactant regulation	comP
+A12	B. pumilus	Qaidam	Biosurfactant regulation	degU
+A12	B. pumilus	Qaidam	Biosurfactant regulation	degS
+A12	B. pumilus	Qaidam	Biosurfactant regulation	rapA
+A12	B. pumilus	Qaidam	Biosurfactant regulation	srfAD
+A12	B. pumilus	Qaidam	Biosurfactant regulation	srfAB
+A12	B. pumilus	Qaidam	Biosurfactant regulation	rapA
+A12	B. pumilus	Qaidam	Biosurfactant regulation	spo0A
+A12	B. pumilus	Qaidam	Biosurfactant regulation	rapA
+A12	B. pumilus	Qaidam	Biosurfactant regulation	srfAA
+A12	B. pumilus	Qaidam	Biosurfactant regulation	srfAB
+A12	B. pumilus	Qaidam	Biosurfactant regulation	srfAC
+A12	B. pumilus	Qaidam	Biosurfactant regulation	srfAD
+A12	B. pumilus	Qaidam	Biosurfactant regulation	rapA
+A12	B. pumilus	Qaidam	Biosurfactant regulation	rapA
+A12	B. pumilus	Qaidam	Two-component	cheB
+A12	B. pumilus	Qaidam	Two-component	phoP
+A12	B. pumilus	Qaidam	Two-component	cheA
+A12	B. pumilus	Qaidam	Two-component	cheB
+A12	B. pumilus	Qaidam	Two-component	cheY
+A12	B. pumilus	Qaidam	Two-component	cheB
+A12	B. pumilus	Qaidam	Two-component	cheB
+A12	B. pumilus	Qaidam	Osmotic stress	opuC
+A12	B. pumilus	Qaidam	Osmotic stress	opuC
+A12	B. pumilus	Qaidam	Osmotic stress	opuC
+A12	B. pumilus	Qaidam	Osmotic stress	opuC
+A12	B. pumilus	Qaidam	Osmotic stress	opuD
+A12	B. pumilus	Qaidam	Osmotic stress	opuC
+A12	B. pumilus	Qaidam	Osmotic stress	opuA
+A12	B. pumilus	Qaidam	Osmotic stress	opuA
+A12	B. pumilus	Qaidam	Osmotic stress	opuA
+A12	B. pumilus	Qaidam	Heat shock/Chaperones	clpP
+A12	B. pumilus	Qaidam	Heat shock/Chaperones	clpX
+A12	B. pumilus	Qaidam	Heat shock/Chaperones	groEL
+A12	B. pumilus	Qaidam	Heat shock/Chaperones	groES
+A12	B. pumilus	Qaidam	Heat shock/Chaperones	grpE
+A12	B. pumilus	Qaidam	Heat shock/Chaperones	dnaK
+A12	B. pumilus	Qaidam	Heat shock/Chaperones	dnaJ
+A12	B. pumilus	Qaidam	SOS/DNA repair	uvrA
+A12	B. pumilus	Qaidam	SOS/DNA repair	uvrB
+A12	B. pumilus	Qaidam	SOS/DNA repair	mutS
+A12	B. pumilus	Qaidam	SOS/DNA repair	recA
+A12	B. pumilus	Qaidam	SOS/DNA repair	lexA
+A12	B. pumilus	Qaidam	SOS/DNA repair	uvrB
+A12	B. pumilus	Qaidam	SOS/DNA repair	mutL
+A12	B. pumilus	Qaidam	SOS/DNA repair	mutS
+A12	B. pumilus	Qaidam	Sporulation	spo0B
+A12	B. pumilus	Qaidam	Sporulation	spoVK
+A12	B. pumilus	Qaidam	Sporulation	spoIIA
+A12	B. pumilus	Qaidam	Sporulation	spoIIA
+A12	B. pumilus	Qaidam	Sporulation	spo0A
+A12	B. pumilus	Qaidam	Sporulation	spoIIE
+A12	B. pumilus	Qaidam	Membrane adaptation	des
+A12	B. pumilus	Qaidam	Membrane adaptation	des
+A12	B. pumilus	Qaidam	Membrane adaptation	des
+A12	B. pumilus	Qaidam	Membrane adaptation	plsX
+A12	B. pumilus	Qaidam	Membrane adaptation	fabI
+A12	B. pumilus	Qaidam	Membrane adaptation	fabF
+A12	B. pumilus	Qaidam	Membrane adaptation	fabH
+A12	B. pumilus	Qaidam	Membrane adaptation	fabZ
+A12	B. pumilus	Qaidam	Sigma factors	rpoE
+A12	B. pumilus	Qaidam	Sigma factors	sigX
+A12	B. pumilus	Qaidam	Sigma factors	sigB
+A12	B. pumilus	Qaidam	Sigma factors	sigW
+A12	B. pumilus	Qaidam	Oxidative stress	ahpC
+A12	B. pumilus	Qaidam	Oxidative stress	katA
+A12	B. pumilus	Qaidam	Oxidative stress	oxyR
+A12	B. pumilus	Qaidam	Oxidative stress	sodA
+A12	B. pumilus	Qaidam	Oxidative stress	perR
+A12	B. pumilus	Qaidam	Oxidative stress	katA
+A12	B. pumilus	Qaidam	Cold shock	cspD
+A12	B. pumilus	Qaidam	Cold shock	cspC
+A12	B. pumilus	Qaidam	Cold shock	cspR
+A12	B. pumilus	Qaidam	Cold shock	cspB
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	ectA
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	ectB
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	ectC
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	opuD
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	opuC
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	opuD
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	opuA
+A13	Virgibacillus sp.	Qaidam	Osmotic stress	opuD
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	plsX
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	fabZ
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	des
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	des
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	des
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	fabF
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	fabH
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	fabF
+A13	Virgibacillus sp.	Qaidam	Membrane adaptation	fabI
+A13	Virgibacillus sp.	Qaidam	Two-component	cheY
+A13	Virgibacillus sp.	Qaidam	Two-component	cheB
+A13	Virgibacillus sp.	Qaidam	Two-component	cheY
+A13	Virgibacillus sp.	Qaidam	Two-component	phoP
+A13	Virgibacillus sp.	Qaidam	Two-component	cheY
+A13	Virgibacillus sp.	Qaidam	Two-component	cheA
+A13	Virgibacillus sp.	Qaidam	SOS/DNA repair	recA
+A13	Virgibacillus sp.	Qaidam	SOS/DNA repair	mutS
+A13	Virgibacillus sp.	Qaidam	SOS/DNA repair	mutL
+A13	Virgibacillus sp.	Qaidam	SOS/DNA repair	lexA
+A13	Virgibacillus sp.	Qaidam	SOS/DNA repair	mutS
+A13	Virgibacillus sp.	Qaidam	SOS/DNA repair	uvrA
+A13	Virgibacillus sp.	Qaidam	SOS/DNA repair	uvrB
+A13	Virgibacillus sp.	Qaidam	Sporulation	spoVK
+A13	Virgibacillus sp.	Qaidam	Sporulation	spoIIA
+A13	Virgibacillus sp.	Qaidam	Sporulation	spoIIA
+A13	Virgibacillus sp.	Qaidam	Sporulation	spoIIE
+A13	Virgibacillus sp.	Qaidam	Cold shock	cspB
+A13	Virgibacillus sp.	Qaidam	Cold shock	cspB
+A13	Virgibacillus sp.	Qaidam	Cold shock	cspR
+A13	Virgibacillus sp.	Qaidam	Cold shock	cspL
+A13	Virgibacillus sp.	Qaidam	Sigma factors	sigX
+A13	Virgibacillus sp.	Qaidam	Sigma factors	rpoE
+A13	Virgibacillus sp.	Qaidam	Sigma factors	sigW
+A13	Virgibacillus sp.	Qaidam	Sigma factors	sigB
+A13	Virgibacillus sp.	Qaidam	Sigma factors	sigW
+A13	Virgibacillus sp.	Qaidam	Sigma factors	sigW
+A13	Virgibacillus sp.	Qaidam	Biosurfactant regulation	rapA
+A13	Virgibacillus sp.	Qaidam	Biosurfactant regulation	degU
+A13	Virgibacillus sp.	Qaidam	Biosurfactant regulation	degS
+A13	Virgibacillus sp.	Qaidam	Biosurfactant regulation	degU
+A13	Virgibacillus sp.	Qaidam	Biosurfactant regulation	rapA
+A13	Virgibacillus sp.	Qaidam	Biosurfactant regulation	rapA
+A13	Virgibacillus sp.	Qaidam	Biosurfactant regulation	srfAB
+A13	Virgibacillus sp.	Qaidam	Oxidative stress	katA
+A13	Virgibacillus sp.	Qaidam	Oxidative stress	katA
+A13	Virgibacillus sp.	Qaidam	Oxidative stress	ahpC
+A13	Virgibacillus sp.	Qaidam	Oxidative stress	sodA
+A13	Virgibacillus sp.	Qaidam	Oxidative stress	sodA
+A13	Virgibacillus sp.	Qaidam	Oxidative stress	perR
+A13	Virgibacillus sp.	Qaidam	Oxidative stress	ahpF
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	clpX
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	grpE
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	dnaK
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	dnaJ
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	clpP
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	htpG
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	groEL
+A13	Virgibacillus sp.	Qaidam	Heat shock/Chaperones	groES
+A14	B. zhangzhouensis	Qaidam	SOS/DNA repair	lexA
+A14	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutL
+A14	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A14	B. zhangzhouensis	Qaidam	SOS/DNA repair	recA
+A14	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrB
+A14	B. zhangzhouensis	Qaidam	SOS/DNA repair	uvrA
+A14	B. zhangzhouensis	Qaidam	SOS/DNA repair	mutS
+A14	B. zhangzhouensis	Qaidam	Sporulation	spoVK
+A14	B. zhangzhouensis	Qaidam	Sporulation	spo0B
+A14	B. zhangzhouensis	Qaidam	Sporulation	spo0A
+A14	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A14	B. zhangzhouensis	Qaidam	Sporulation	spoIIA
+A14	B. zhangzhouensis	Qaidam	Sporulation	spoIIE
+A14	B. zhangzhouensis	Qaidam	Two-component	cheA
+A14	B. zhangzhouensis	Qaidam	Two-component	cheB
+A14	B. zhangzhouensis	Qaidam	Two-component	cheY
+A14	B. zhangzhouensis	Qaidam	Two-component	cheB
+A14	B. zhangzhouensis	Qaidam	Two-component	phoP
+A14	B. zhangzhouensis	Qaidam	Two-component	cheB
+A14	B. zhangzhouensis	Qaidam	Two-component	cheB
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	plsX
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	fabZ
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	des
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	fabI
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	fabH
+A14	B. zhangzhouensis	Qaidam	Membrane adaptation	fabF
+A14	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A14	B. zhangzhouensis	Qaidam	Sigma factors	sigX
+A14	B. zhangzhouensis	Qaidam	Sigma factors	sigW
+A14	B. zhangzhouensis	Qaidam	Sigma factors	rpoE
+A14	B. zhangzhouensis	Qaidam	Sigma factors	sigB
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degS
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	degU
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	spo0A
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAA
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAB
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAC
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	srfAD
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comP
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	comA
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A14	B. zhangzhouensis	Qaidam	Biosurfactant regulation	rapA
+A14	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpX
+A14	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	grpE
+A14	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaK
+A14	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	dnaJ
+A14	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groES
+A14	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	groEL
+A14	B. zhangzhouensis	Qaidam	Heat shock/Chaperones	clpP
+A14	B. zhangzhouensis	Qaidam	Oxidative stress	sodA
+A14	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A14	B. zhangzhouensis	Qaidam	Oxidative stress	katA
+A14	B. zhangzhouensis	Qaidam	Oxidative stress	perR
+A14	B. zhangzhouensis	Qaidam	Oxidative stress	ahpC
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuD
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuA
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A14	B. zhangzhouensis	Qaidam	Osmotic stress	opuC
+A14	B. zhangzhouensis	Qaidam	Cold shock	cspB
+A14	B. zhangzhouensis	Qaidam	Cold shock	cspR
+A14	B. zhangzhouensis	Qaidam	Cold shock	cspD
+A14	B. zhangzhouensis	Qaidam	Cold shock	cspC
+H2	P. atlantica	Marine	SOS/DNA repair	uvrB
+H2	P. atlantica	Marine	SOS/DNA repair	uvrA
+H2	P. atlantica	Marine	SOS/DNA repair	mutH
+H2	P. atlantica	Marine	SOS/DNA repair	recA
+H2	P. atlantica	Marine	SOS/DNA repair	mutS
+H2	P. atlantica	Marine	SOS/DNA repair	uvrB
+H2	P. atlantica	Marine	SOS/DNA repair	uvrA
+H2	P. atlantica	Marine	SOS/DNA repair	lexA
+H2	P. atlantica	Marine	SOS/DNA repair	mutL
+H2	P. atlantica	Marine	Oxidative stress	katB
+H2	P. atlantica	Marine	Oxidative stress	ahpC
+H2	P. atlantica	Marine	Oxidative stress	ahpF
+H2	P. atlantica	Marine	Oxidative stress	ahpC
+H2	P. atlantica	Marine	Oxidative stress	perR
+H2	P. atlantica	Marine	Oxidative stress	oxyR
+H2	P. atlantica	Marine	Oxidative stress	sodB
+H2	P. atlantica	Marine	Oxidative stress	oxyR
+H2	P. atlantica	Marine	Membrane adaptation	fabH
+H2	P. atlantica	Marine	Membrane adaptation	fabZ
+H2	P. atlantica	Marine	Membrane adaptation	fabF
+H2	P. atlantica	Marine	Membrane adaptation	plsX
+H2	P. atlantica	Marine	Membrane adaptation	fabF
+H2	P. atlantica	Marine	Membrane adaptation	des
+H2	P. atlantica	Marine	Membrane adaptation	des
+H2	P. atlantica	Marine	Membrane adaptation	des
+H2	P. atlantica	Marine	Membrane adaptation	fabZ
+H2	P. atlantica	Marine	Heat shock/Chaperones	dnaK
+H2	P. atlantica	Marine	Heat shock/Chaperones	dnaJ
+H2	P. atlantica	Marine	Heat shock/Chaperones	grpE
+H2	P. atlantica	Marine	Heat shock/Chaperones	clpP
+H2	P. atlantica	Marine	Heat shock/Chaperones	clpX
+H2	P. atlantica	Marine	Heat shock/Chaperones	clpB
+H2	P. atlantica	Marine	Heat shock/Chaperones	dnaK
+H2	P. atlantica	Marine	Heat shock/Chaperones	groES
+H2	P. atlantica	Marine	Heat shock/Chaperones	groEL
+H2	P. atlantica	Marine	Heat shock/Chaperones	htpG
+H2	P. atlantica	Marine	Two-component	cheY
+H2	P. atlantica	Marine	Two-component	cheY
+H2	P. atlantica	Marine	Two-component	phoP
+H2	P. atlantica	Marine	Two-component	cheB
+H2	P. atlantica	Marine	Two-component	cheY
+H2	P. atlantica	Marine	Two-component	cheB
+H2	P. atlantica	Marine	Two-component	cheY
+H2	P. atlantica	Marine	Two-component	cheB
+H2	P. atlantica	Marine	Two-component	envZ
+H2	P. atlantica	Marine	Two-component	ompR
+H2	P. atlantica	Marine	Two-component	cheB
+H2	P. atlantica	Marine	Two-component	cheA
+H2	P. atlantica	Marine	Two-component	cheY
+H2	P. atlantica	Marine	Two-component	cheY
+H2	P. atlantica	Marine	Two-component	cheB
+H2	P. atlantica	Marine	Osmotic stress	betA
+H2	P. atlantica	Marine	Osmotic stress	betB
+H2	P. atlantica	Marine	Osmotic stress	proX
+H2	P. atlantica	Marine	Sigma factors	rpoE
+H2	P. atlantica	Marine	Sigma factors	rpoE
+H2	P. atlantica	Marine	Sigma factors	rpoS
+H2	P. atlantica	Marine	Sigma factors	sigW
+H2	P. atlantica	Marine	Sigma factors	rpoH
+H2	P. atlantica	Marine	Sigma factors	sigW
+H2	P. atlantica	Marine	Biosurfactant regulation	rapA
+H2	P. atlantica	Marine	Biosurfactant regulation	degU
+H2	P. atlantica	Marine	Biosurfactant regulation	degS
+H2	P. atlantica	Marine	Biosurfactant regulation	rapA
+H2	P. atlantica	Marine	Biosurfactant regulation	degS
+H2	P. atlantica	Marine	Cold shock	cspD
+H2	P. atlantica	Marine	Cold shock	cspL
+H3	Pseudoalteromonas sp.	Marine	Membrane adaptation	plsX
+H3	Pseudoalteromonas sp.	Marine	Membrane adaptation	fabF
+H3	Pseudoalteromonas sp.	Marine	Membrane adaptation	fabZ
+H3	Pseudoalteromonas sp.	Marine	Membrane adaptation	fabF
+H3	Pseudoalteromonas sp.	Marine	Membrane adaptation	fabF
+H3	Pseudoalteromonas sp.	Marine	Membrane adaptation	des
+H3	Pseudoalteromonas sp.	Marine	Membrane adaptation	fabH
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheY
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheY
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheA
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	ompR
+H3	Pseudoalteromonas sp.	Marine	Two-component	envZ
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheY
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheY
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheY
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	cheB
+H3	Pseudoalteromonas sp.	Marine	Two-component	phoP
+H3	Pseudoalteromonas sp.	Marine	Cold shock	cspD
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	grpE
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	htpG
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	groEL
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	groES
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	clpB
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	dnaK
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	groES
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	clpX
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	clpP
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	dnaK
+H3	Pseudoalteromonas sp.	Marine	Heat shock/Chaperones	dnaJ
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	sodB
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	oxyR
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	oxyR
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	ahpC
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	katB
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	ahpC
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	ahpF
+H3	Pseudoalteromonas sp.	Marine	Oxidative stress	sodA
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	lexA
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	mutL
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	mutH
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	recA
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	uvrA
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	mutS
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	recA
+H3	Pseudoalteromonas sp.	Marine	SOS/DNA repair	uvrB
+H3	Pseudoalteromonas sp.	Marine	Osmotic stress	proX
+H3	Pseudoalteromonas sp.	Marine	Sigma factors	rpoH
+H3	Pseudoalteromonas sp.	Marine	Sigma factors	rpoE
+H3	Pseudoalteromonas sp.	Marine	Sigma factors	rpoE
+H3	Pseudoalteromonas sp.	Marine	Sigma factors	sigW
+H3	Pseudoalteromonas sp.	Marine	Sigma factors	rpoS
+H3	Pseudoalteromonas sp.	Marine	Biosurfactant regulation	rapA
+H3	Pseudoalteromonas sp.	Marine	Biosurfactant regulation	rapA
+H3	Pseudoalteromonas sp.	Marine	Biosurfactant regulation	degU
+H3	Pseudoalteromonas sp.	Marine	Biosurfactant regulation	degS
+H4	S. yanoikuyae	Marine	Osmotic stress	proP
+H4	S. yanoikuyae	Marine	Osmotic stress	ectA
+H4	S. yanoikuyae	Marine	Osmotic stress	ectB
+H4	S. yanoikuyae	Marine	Osmotic stress	ectC
+H4	S. yanoikuyae	Marine	Osmotic stress	proP
+H4	S. yanoikuyae	Marine	Osmotic stress	proP
+H4	S. yanoikuyae	Marine	Two-component	ompR
+H4	S. yanoikuyae	Marine	Two-component	ompR
+H4	S. yanoikuyae	Marine	Two-component	cheB
+H4	S. yanoikuyae	Marine	Two-component	ompR
+H4	S. yanoikuyae	Marine	Two-component	cheY
+H4	S. yanoikuyae	Marine	Two-component	cheB
+H4	S. yanoikuyae	Marine	Two-component	ompR
+H4	S. yanoikuyae	Marine	Two-component	ompR
+H4	S. yanoikuyae	Marine	Two-component	cheB
+H4	S. yanoikuyae	Marine	Two-component	ompR
+H4	S. yanoikuyae	Marine	Two-component	ompR
+H4	S. yanoikuyae	Marine	Two-component	cheB
+H4	S. yanoikuyae	Marine	Two-component	cheA
+H4	S. yanoikuyae	Marine	Two-component	cheB
+H4	S. yanoikuyae	Marine	Membrane adaptation	fabZ
+H4	S. yanoikuyae	Marine	Membrane adaptation	fabH
+H4	S. yanoikuyae	Marine	Membrane adaptation	plsX
+H4	S. yanoikuyae	Marine	Membrane adaptation	cfa
+H4	S. yanoikuyae	Marine	Membrane adaptation	fabI
+H4	S. yanoikuyae	Marine	Membrane adaptation	fabF
+H4	S. yanoikuyae	Marine	Membrane adaptation	ole
+H4	S. yanoikuyae	Marine	Oxidative stress	oxyR
+H4	S. yanoikuyae	Marine	Oxidative stress	katA
+H4	S. yanoikuyae	Marine	Oxidative stress	oxyR
+H4	S. yanoikuyae	Marine	Oxidative stress	sodB
+H4	S. yanoikuyae	Marine	Oxidative stress	ahpC
+H4	S. yanoikuyae	Marine	Oxidative stress	ahpF
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	groES
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	groEL
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	hsp
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	dnaK
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	dnaK
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	dnaJ
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	dnaJ
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	clpB
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	clpP
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	clpX
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	grpE
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	groEL
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	groES
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	htpG
+H4	S. yanoikuyae	Marine	Heat shock/Chaperones	htpG
+H4	S. yanoikuyae	Marine	SOS/DNA repair	uvrB
+H4	S. yanoikuyae	Marine	SOS/DNA repair	uvrA
+H4	S. yanoikuyae	Marine	SOS/DNA repair	mutL
+H4	S. yanoikuyae	Marine	SOS/DNA repair	mutS
+H4	S. yanoikuyae	Marine	SOS/DNA repair	recA
+H4	S. yanoikuyae	Marine	SOS/DNA repair	uvrA
+H4	S. yanoikuyae	Marine	SOS/DNA repair	lexA
+H4	S. yanoikuyae	Marine	Cold shock	cspA
+H4	S. yanoikuyae	Marine	Sigma factors	rpoH
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	hsp
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaJ
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaK
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	groES
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	groEL
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	clpB
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	grpE
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaK
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaJ
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	clpX
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	clpP
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	htpG
+L1	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaJ
+L1	Sphingobium sp.	Marine	Two-component	cheB
+L1	Sphingobium sp.	Marine	Two-component	ompR
+L1	Sphingobium sp.	Marine	Two-component	ompR
+L1	Sphingobium sp.	Marine	Two-component	cheB
+L1	Sphingobium sp.	Marine	Two-component	cheY
+L1	Sphingobium sp.	Marine	Two-component	cheB
+L1	Sphingobium sp.	Marine	Two-component	cheB
+L1	Sphingobium sp.	Marine	Two-component	ompR
+L1	Sphingobium sp.	Marine	Two-component	ompR
+L1	Sphingobium sp.	Marine	Two-component	cheB
+L1	Sphingobium sp.	Marine	Membrane adaptation	fabI
+L1	Sphingobium sp.	Marine	Membrane adaptation	plsX
+L1	Sphingobium sp.	Marine	Membrane adaptation	fabH
+L1	Sphingobium sp.	Marine	Membrane adaptation	fabZ
+L1	Sphingobium sp.	Marine	Membrane adaptation	cfa
+L1	Sphingobium sp.	Marine	Membrane adaptation	fabF
+L1	Sphingobium sp.	Marine	Membrane adaptation	des
+L1	Sphingobium sp.	Marine	Membrane adaptation	fabI
+L1	Sphingobium sp.	Marine	Oxidative stress	katA
+L1	Sphingobium sp.	Marine	Oxidative stress	sodB
+L1	Sphingobium sp.	Marine	Oxidative stress	ahpF
+L1	Sphingobium sp.	Marine	Oxidative stress	ahpC
+L1	Sphingobium sp.	Marine	Oxidative stress	oxyR
+L1	Sphingobium sp.	Marine	Oxidative stress	sodB
+L1	Sphingobium sp.	Marine	Oxidative stress	oxyR
+L1	Sphingobium sp.	Marine	Oxidative stress	katB
+L1	Sphingobium sp.	Marine	Oxidative stress	oxyR
+L1	Sphingobium sp.	Marine	SOS/DNA repair	lexA
+L1	Sphingobium sp.	Marine	SOS/DNA repair	mutL
+L1	Sphingobium sp.	Marine	SOS/DNA repair	recA
+L1	Sphingobium sp.	Marine	SOS/DNA repair	uvrA
+L1	Sphingobium sp.	Marine	SOS/DNA repair	mutS
+L1	Sphingobium sp.	Marine	SOS/DNA repair	uvrB
+L1	Sphingobium sp.	Marine	SOS/DNA repair	uvrA
+L1	Sphingobium sp.	Marine	Osmotic stress	ectA
+L1	Sphingobium sp.	Marine	Osmotic stress	ectB
+L1	Sphingobium sp.	Marine	Osmotic stress	ectC
+L1	Sphingobium sp.	Marine	Osmotic stress	proP
+L1	Sphingobium sp.	Marine	Osmotic stress	betB
+L1	Sphingobium sp.	Marine	Cold shock	cspA
+L1	Sphingobium sp.	Marine	Sigma factors	rpoH
+L2	Sphingobium sp.	Marine	Membrane adaptation	fabZ
+L2	Sphingobium sp.	Marine	Membrane adaptation	fabI
+L2	Sphingobium sp.	Marine	Membrane adaptation	plsX
+L2	Sphingobium sp.	Marine	Membrane adaptation	fabH
+L2	Sphingobium sp.	Marine	Membrane adaptation	fabF
+L2	Sphingobium sp.	Marine	Membrane adaptation	cfa
+L2	Sphingobium sp.	Marine	Membrane adaptation	des
+L2	Sphingobium sp.	Marine	Membrane adaptation	fabI
+L2	Sphingobium sp.	Marine	Two-component	ompR
+L2	Sphingobium sp.	Marine	Two-component	ompR
+L2	Sphingobium sp.	Marine	Two-component	cheB
+L2	Sphingobium sp.	Marine	Two-component	cheY
+L2	Sphingobium sp.	Marine	Two-component	cheB
+L2	Sphingobium sp.	Marine	Two-component	ompR
+L2	Sphingobium sp.	Marine	Two-component	cheB
+L2	Sphingobium sp.	Marine	Two-component	ompR
+L2	Sphingobium sp.	Marine	Two-component	cheB
+L2	Sphingobium sp.	Marine	Two-component	cheB
+L2	Sphingobium sp.	Marine	Oxidative stress	sodB
+L2	Sphingobium sp.	Marine	Oxidative stress	katA
+L2	Sphingobium sp.	Marine	Oxidative stress	ahpF
+L2	Sphingobium sp.	Marine	Oxidative stress	ahpC
+L2	Sphingobium sp.	Marine	Oxidative stress	oxyR
+L2	Sphingobium sp.	Marine	Oxidative stress	oxyR
+L2	Sphingobium sp.	Marine	Oxidative stress	katB
+L2	Sphingobium sp.	Marine	Oxidative stress	oxyR
+L2	Sphingobium sp.	Marine	Oxidative stress	sodB
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaJ
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	groES
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	groEL
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaK
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	clpB
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	grpE
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaK
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaJ
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	clpP
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	clpX
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	hsp
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	htpG
+L2	Sphingobium sp.	Marine	Heat shock/Chaperones	dnaJ
+L2	Sphingobium sp.	Marine	SOS/DNA repair	lexA
+L2	Sphingobium sp.	Marine	SOS/DNA repair	recA
+L2	Sphingobium sp.	Marine	SOS/DNA repair	mutL
+L2	Sphingobium sp.	Marine	SOS/DNA repair	uvrA
+L2	Sphingobium sp.	Marine	SOS/DNA repair	mutS
+L2	Sphingobium sp.	Marine	SOS/DNA repair	uvrB
+L2	Sphingobium sp.	Marine	SOS/DNA repair	uvrA
+L2	Sphingobium sp.	Marine	Osmotic stress	proP
+L2	Sphingobium sp.	Marine	Osmotic stress	ectC
+L2	Sphingobium sp.	Marine	Osmotic stress	ectB
+L2	Sphingobium sp.	Marine	Osmotic stress	ectA
+L2	Sphingobium sp.	Marine	Osmotic stress	betB
+L2	Sphingobium sp.	Marine	Cold shock	cspA
+L2	Sphingobium sp.	Marine	Sigma factors	rpoH
+L3	Kocuria rosea	Marine	SOS/DNA repair	uvrB
+L3	Kocuria rosea	Marine	SOS/DNA repair	uvrA
+L3	Kocuria rosea	Marine	SOS/DNA repair	recA
+L3	Kocuria rosea	Marine	SOS/DNA repair	lexA
+L3	Kocuria rosea	Marine	SOS/DNA repair	uvrA
+L3	Kocuria rosea	Marine	SOS/DNA repair	uvrA
+L3	Kocuria rosea	Marine	SOS/DNA repair	uvrA
+L3	Kocuria rosea	Marine	Osmotic stress	betB
+L3	Kocuria rosea	Marine	Osmotic stress	opuC
+L3	Kocuria rosea	Marine	Osmotic stress	betT
+L3	Kocuria rosea	Marine	Osmotic stress	betT
+L3	Kocuria rosea	Marine	Osmotic stress	opuC
+L3	Kocuria rosea	Marine	Osmotic stress	opuB
+L3	Kocuria rosea	Marine	Osmotic stress	opuB
+L3	Kocuria rosea	Marine	Biosurfactant regulation	degU
+L3	Kocuria rosea	Marine	Biosurfactant regulation	degU
+L3	Kocuria rosea	Marine	Membrane adaptation	des
+L3	Kocuria rosea	Marine	Membrane adaptation	ole
+L3	Kocuria rosea	Marine	Membrane adaptation	ole
+L3	Kocuria rosea	Marine	Membrane adaptation	fabH
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	dnaJ
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	groEL
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	clpP
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	clpP
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	clpX
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	dnaK
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	grpE
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	clpB
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	groES
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	groEL
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	clpP
+L3	Kocuria rosea	Marine	Heat shock/Chaperones	clpP
+L3	Kocuria rosea	Marine	Oxidative stress	sodA
+L3	Kocuria rosea	Marine	Oxidative stress	katA
+L3	Kocuria rosea	Marine	Oxidative stress	sodC

@@ -149,9 +149,10 @@ lipopeptide_comp <- gp_data %>%
   ) %>%
   mutate(across(where(is.numeric),~round(.,2)))
 
-message("Lipopeptide producer comparison (superseded, see docs/DATA_NOTES.md):")
+message("Lipopeptide producer summary (single surfactin-family cluster):")
 print(lipopeptide_comp)
-save_table(lipopeptide_comp,"module06_lipopeptide_comparison",dir=TABLES_MAIN)
+# Not saved: the old Surfactin vs Lichenysin comparison it wrote
+# (module06_lipopeptide_comparison.csv) is superseded; see docs/DATA_NOTES.md.
 
 # -----------------------------------------------------------------------------
 # 7. H2E-10C paradox analysis
@@ -185,12 +186,24 @@ env_comp <- gp_data %>%
 message("Environment comparison:")
 print(env_comp)
 
+# Exact test: with 14 Qaidam against 3 marine strains the normal
+# approximation is not appropriate, and the manuscript reports the exact
+# result (Mann-Whitney U = 38, p = 0.03). exact=FALSE gave p = 0.0376.
 env_wt <- wilcox.test(max_dg_OD_4C ~ environment,
                       data=gp_data %>% filter(!is.na(environment),
                                               !is.na(max_dg_OD_4C)),
-                      exact=FALSE)
-message("Wilcoxon Qaidam vs Marine: W=",round(env_wt$statistic,1),
+                      exact=TRUE)
+message("Wilcoxon Qaidam vs Marine (exact): W=",round(env_wt$statistic,1),
         " p=",round(env_wt$p.value,4))
+
+# Keep the test beside the medians so the comparison can be checked.
+n_mar <- sum(env_comp$n[env_comp$environment=="Marine"])
+n_qai <- sum(env_comp$n[env_comp$environment=="Qaidam"])
+env_comp <- env_comp %>%
+  mutate(test        = "Wilcoxon rank-sum, exact, two-sided",
+         W           = round(unname(env_wt$statistic), 2),
+         U_qaidam    = round(n_mar * n_qai - unname(env_wt$statistic), 2),
+         p_value     = signif(env_wt$p.value, 4))
 
 save_table(env_comp,"module06_environment_comparison",dir=TABLES_MAIN)
 
@@ -298,7 +311,7 @@ p_csi_bgc <- gp_data %>%
   filter(!is.na(has_lipopeptide_bgc), !is.na(CSI_class)) %>%
   mutate(bgc_label=if_else(has_lipopeptide_bgc,
                             "BGC-positive","BGC-negative")) %>%
-  count(bgc_label, CSI_class) %>%
+  dplyr::count(bgc_label, CSI_class) %>%
   ggplot(aes(x=bgc_label, y=n, fill=CSI_class)) +
   geom_col(position="fill", width=0.6) +
   scale_fill_manual(values=COL_CSI, name="CSI class") +

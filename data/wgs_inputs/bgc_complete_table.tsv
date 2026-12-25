@@ -1,0 +1,207 @@
+Isolate	Species	Environment	Region	BGC_type	Known_cluster	At_contig_edge	BGC_key
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_1.region001	other		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_11.region001	NRP-metallophore		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_13.region001	betalactone		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_14.region001	betalactone		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_2.region001	terpene		edge	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_2.region002	T3PKS		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_2.region003	RiPP-like		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_3.region001	RRE-containing		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_3.region002	terpene		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_4.region001	T1PKS		complete	lichenysin,fengycin
+A1	B. zhangzhouensis	Qaidam	BEDIJHKF_7.region001	NRPS		complete	lichenysin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_1.region001	betalactone		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_1.region002	T3PKS		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_1.region003	terpene		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_1.region004	betalactone		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_1.region005	NI-siderophore		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_1.region006	RRE-containing		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_2.region001	RiPP-like		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_2.region002	other		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_3.region001	T1PKS		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_4.region001	sactipeptide		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_5.region001	NRP-metallophore		complete	surfactin,fengycin
+A2	B. zhangzhouensis	Qaidam	MPJIBKIM_6.region001	NRPS		edge	surfactin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_1.region001	other		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_14.region001	NRP-metallophore		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_16.region001	betalactone		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_2.region001	RRE-containing		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_2.region002	terpene		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_3.region001	T1PKS		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_4.region001	terpene		edge	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_4.region002	T3PKS		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_6.region001	NRPS		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_7.region001	RiPP-like		complete	lichenysin,fengycin
+A3	B. zhangzhouensis	Qaidam	OJFCCECO_9.region001	betalactone		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_1.region001	betalactone		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_1.region002	RiPP-like		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_1.region003	T3PKS		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_1.region004	terpene		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_1.region005	betalactone		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_1.region006	NI-siderophore		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_1.region007	RRE-containing		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_2.region001	NRP-metallophore		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_2.region002	other		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_3.region001	NRPS		complete	lichenysin,fengycin
+A4	B. zhangzhouensis	Qaidam	HOBLKIAI_4.region001	NRPS		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_1.region001	other		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_2.region001	RiPP-like		edge	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_3.region001	RiPP-like		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_3.region002	betalactone		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_4.region001	betalactone		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_4.region002	terpene		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_4.region003	T3PKS		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_5.region001	RRE-containing		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_5.region002	terpene		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_6.region001	NRPS		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_7.region001	NRPS		complete	lichenysin,fengycin
+A5	B. zhangzhouensis	Qaidam	DMMLBHPH_9.region001	NRP-metallophore		complete	lichenysin,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_1.region001	terpene		complete	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_11.region001	LAP		complete	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_12.region001	NRPS		edge	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_15.region001	lassopeptide		complete	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_19.region001	NRPS		edge	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_21.region001	NRPS		edge	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_25.region001	terpene		complete	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_27.region001	betalactone		complete	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_36.region001	NRPS		edge	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_7.region001	T3PKS		complete	desmamide,koranimine,fengycin
+A6	P. frigoritolerans	Qaidam	FONKDIIJ_8.region001	NI-siderophore		complete	desmamide,koranimine,fengycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_1.region001	NRP-metallophore		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_1.region002	NI-siderophore		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_15.region001	NRPS-like		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_17.region001	lassopeptide		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_18.region001	NRPS		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_19.region001	RiPP-like		edge	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_19.region002	NRPS		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_2.region001	LAP		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_21.region001	lanthipeptide-class-ii		edge	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_22.region001	RiPP-like		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_25.region001	betalactone		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_27.region001	lanthipeptide-class-i		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_29.region001	NRPS		edge	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_3.region001	lanthipeptide-class-i		complete	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_34.region001	NRPS		edge	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_55.region001	RRE-containing		edge	fengycin,subtilomycin
+A7	B. thuringiensis	Qaidam	DFKDDCMF_9.region001	terpene		complete	fengycin,subtilomycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_1.region001	betalactone		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_1.region002	terpene		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_1.region003	T3PKS		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_1.region004	RiPP-like		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_13.region001	RRE-containing		edge	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_2.region001	NRP-metallophore		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_2.region002	other		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_2.region003	RiPP-like		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_3.region001	NRPS		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_4.region001	T1PKS		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_5.region001	NI-siderophore		complete	lichenysin,fengycin
+A8	B. zhangzhouensis	Qaidam	HLGIJLIB_7.region001	betalactone		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_1.region001	other		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_11.region001	NRP-metallophore		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_13.region001	betalactone		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_14.region001	betalactone		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_2.region001	RiPP-like		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_2.region002	T3PKS		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_2.region003	terpene		edge	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_3.region001	RRE-containing		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_3.region002	terpene		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_4.region001	T1PKS		complete	lichenysin,fengycin
+A9	B. zhangzhouensis	Qaidam	ILMCHADC_7.region001	NRPS		complete	lichenysin,fengycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_1.region001	NRP-metallophore		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_1.region002	NI-siderophore		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_15.region001	NRPS-like		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_17.region001	lassopeptide		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_18.region001	NRPS		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_2.region001	LAP		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_20.region001	T1PKS		edge	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_21.region001	RiPP-like		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_24.region001	betalactone		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_26.region001	NRPS		edge	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_3.region001	NRPS		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_3.region002	RiPP-like		edge	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_30.region001	lanthipeptide-class-i		edge	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_32.region001	NRPS		edge	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_4.region001	lanthipeptide-class-i		complete	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_55.region001	RRE-containing		edge	fengycin,subtilomycin
+A10	B. thuringiensis	Qaidam	PNDHALEA_9.region001	terpene		complete	fengycin,subtilomycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_10.region001	NRPS		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_11.region001	betalactone		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_2.region001	T3PKS		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_2.region002	terpene		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_2.region003	lassopeptide		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_3.region001	terpene		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_3.region002	NI-siderophore		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_6.region001	LAP		complete	koranimine,fengycin
+A11	Peribacillus sp.	Qaidam	GBNLJOOH_9.region001	NRPS		complete	koranimine,fengycin
+A12	B. pumilus	Qaidam	GPEDKKPP_1.region001	terpene		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_10.region001	T1PKS		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_11.region001	NI-siderophore		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_13.region001	lanthipeptide-class-iii		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_15.region001	terpene		edge	
+A12	B. pumilus	Qaidam	GPEDKKPP_16.region001	NRPS		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_18.region001	terpene		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_2.region001	betalactone		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_25.region001	RRE-containing		edge	
+A12	B. pumilus	Qaidam	GPEDKKPP_4.region001	other		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_6.region001	betalactone		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_7.region001	NRP-metallophore		complete	
+A12	B. pumilus	Qaidam	GPEDKKPP_8.region001	T3PKS		edge	
+A13	Virgibacillus sp.	Qaidam	MPBLDBPD_1.region001	ectoine		edge	
+A13	Virgibacillus sp.	Qaidam	MPBLDBPD_1.region002	betalactone		complete	
+A13	Virgibacillus sp.	Qaidam	MPBLDBPD_1.region003	T3PKS		complete	
+A13	Virgibacillus sp.	Qaidam	MPBLDBPD_11.region001	T3PKS		complete	
+A13	Virgibacillus sp.	Qaidam	MPBLDBPD_3.region001	terpene		complete	
+A13	Virgibacillus sp.	Qaidam	MPBLDBPD_8.region001	RiPP-like		edge	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_1.region001	terpene		complete	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_1.region002	betalactone		complete	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_14.region001	RRE-containing		complete	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_15.region001	hypothetical protein		edge	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_17.region001	sactipeptide		complete	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_18.region001	terpene		edge	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_2.region001	other		edge	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_26.region001	lanthipeptide-class-ii		edge	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_29.region001	T3PKS		edge	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_3.region001	betalactone		complete	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_4.region001	RiPP-like		edge	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_5.region001	NRPS		complete	
+A14	B. zhangzhouensis	Qaidam	KEMAFJLC_6.region001	NRPS		complete	
+H2	P. atlantica	Marine	JLOLHGII_1.region001	arylpolyene		complete	
+H2	P. atlantica	Marine	JLOLHGII_1.region002	NI-siderophore		complete	
+H2	P. atlantica	Marine	JLOLHGII_15.region001	RiPP-like		complete	
+H2	P. atlantica	Marine	JLOLHGII_18.region001	RiPP-like		edge	
+H3	Pseudoalteromonas sp.	Marine	KOJIGIHI_1.region001	RiPP-like		complete	arylpolyene
+H3	Pseudoalteromonas sp.	Marine	KOJIGIHI_1.region002	RiPP-like		complete	arylpolyene
+H3	Pseudoalteromonas sp.	Marine	KOJIGIHI_6.region001	arylpolyene		complete	arylpolyene
+H4	S. yanoikuyae	Marine	FLJHPEAD_15.region001	lassopeptide		edge	lassopeptide,ectoine
+H4	S. yanoikuyae	Marine	FLJHPEAD_2.region001	thioamitides		complete	lassopeptide,ectoine
+H4	S. yanoikuyae	Marine	FLJHPEAD_2.region002	ectoine		complete	lassopeptide,ectoine
+H4	S. yanoikuyae	Marine	FLJHPEAD_22.region001	ranthipeptide		complete	lassopeptide,ectoine
+H4	S. yanoikuyae	Marine	FLJHPEAD_26.region001	lassopeptide		complete	lassopeptide,ectoine
+H4	S. yanoikuyae	Marine	FLJHPEAD_30.region001	RRE-containing		complete	lassopeptide,ectoine
+H4	S. yanoikuyae	Marine	FLJHPEAD_4.region001	terpene		complete	lassopeptide,ectoine
+H4	S. yanoikuyae	Marine	FLJHPEAD_9.region001	lassopeptide		complete	lassopeptide,ectoine
+L1	Sphingobium sp.	Marine	BOFMNCFP_1.region001	terpene		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_10.region001	thioamide-NRP		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_12.region001	T3PKS		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_13.region001	hydrogen-cyanide		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_19.region001	lassopeptide		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_2.region001	ranthipeptide		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_21.region001	lassopeptide		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_3.region001	lassopeptide		complete	ectoine,zeaxanthin
+L1	Sphingobium sp.	Marine	BOFMNCFP_4.region001	ectoine		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_1.region001	ranthipeptide		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_11.region001	thioamide-NRP		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_13.region001	T3PKS		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_15.region001	hydrogen-cyanide		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_2.region001	terpene		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_23.region001	lassopeptide		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_26.region001	lassopeptide		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_4.region001	ectoine		complete	ectoine,zeaxanthin
+L2	Sphingobium sp.	Marine	KMCKEDEI_5.region001	lassopeptide		complete	ectoine,zeaxanthin
+L3	Kocuria rosea	Marine	MDNIFFMG_10.region001	terpene		edge	
+L3	Kocuria rosea	Marine	MDNIFFMG_12.region001	NRPS-like		edge	
+L3	Kocuria rosea	Marine	MDNIFFMG_18.region001	NAPAA		complete	
+L3	Kocuria rosea	Marine	MDNIFFMG_32.region001	NI-siderophore		edge	
+L3	Kocuria rosea	Marine	MDNIFFMG_5.region001	T3PKS		complete	
+L3	Kocuria rosea	Marine	MDNIFFMG_5.region002	RiPP-like		edge	
+L3	Kocuria rosea	Marine	MDNIFFMG_54.region001	NAPAA		edge	

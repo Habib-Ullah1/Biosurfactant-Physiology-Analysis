@@ -97,7 +97,7 @@ Strains were classified as Cold-stimulated (CSI > 1.5), Neutral (0.7 ≤ CSI ≤
 Strains were clustered on a matrix of Max(Δγ/OD) values across all temperature × salinity combinations using Ward's D2 linkage on Euclidean distances (`pheatmap::pheatmap()`). Cluster stability was assessed by bootstrapping (1000 iterations, `pvclust` package).
 
 **OD vs production decoupling**
-Spearman correlation between Max(OD) and Max(Δγ/OD) per temperature was computed to test whether biosurfactant production is independent of growth rate. A non-significant or weak correlation formally rules out the confound that high production merely reflects high biomass.
+Spearman correlation between growth and specific productivity per temperature was computed to test whether biosurfactant production is independent of growth. The manuscript correlates each strain's time-course **mean** OD against its time-course **mean** Δγ/OD over 21 strains, averaging the two repeated strain series first; `scripts/05_strain_classification.R` instead correlates the maxima over 23 series, so the table it writes is superseded by the one `scripts/09_reanalysis_tables.R` writes. A non-significant or weak correlation formally rules out the confound that high production merely reflects high biomass.
 
 ---
 
@@ -110,7 +110,7 @@ Strains were coded as BGC-positive (surfactin-family cluster present and intact,
 The total number of BGCs per strain (from WGS pipeline) was correlated with Max(Δγ/OD) at 4°C using Spearman's rho.
 
 **Stress gene linkage**
-Biosurfactant regulation gene counts (from stress gene analysis in WGS pipeline) were correlated with Max(Δγ/OD) at 4°C and AUC(Δγ/OD) at 4°C using Spearman's rho.
+Biosurfactant regulation gene counts (the `Biosurfactant_reg` column of the companion pipeline's `bgc_stress_correlation.tsv`, not `stress_genes_all.tsv`) were correlated with Max(Δγ/OD) at 4°C and AUC(Δγ/OD) at 4°C using Spearman's rho.
 
 **Within-species comparisons**
 For *B. zhangzhouensis* strains (n = 7–8 depending on salinity data availability), phylogenetic position (from IQ-TREE2 core genome tree) was plotted alongside CSI values to test whether cold-inducibility is a derived trait within the clade.

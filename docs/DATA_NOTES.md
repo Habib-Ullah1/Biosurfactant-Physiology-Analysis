@@ -76,11 +76,62 @@ join matched only 12 of the 17 strains that have both a genome and physiology,
 and because the regulatory gene count comes from the `Biosurfactant_reg` column
 of the companion pipeline's `bgc_stress_correlation.tsv`.
 
-## 5. Things still open
+Modules 02 to 07 write three of these four tables from their older definitions,
+so `09_reanalysis_tables.R` has to run after them, not before. `jobs/run_analysis.sh`
+now runs them in that order.
 
-- The figures under `figures/` and `results/` are the original thesis-chapter
-  set. They do not correspond to the manuscript's figures and have not been
-  regenerated.
+## 5. Removed and renamed
+
+- `tables/main/module06_lipopeptide_comparison.csv` has been removed. It was
+  written when the lipopeptide cluster was split between a "Lichenysin" and a
+  "Surfactin" label, and compared the two groups. With the corrected single
+  identification there is nothing left to compare, and the file's two rows both
+  carried the same label.
+- The `figures/` directory has been removed. The scripts recreate it; the
+  manuscript's own figures are held with the manuscript.
+- The WGS input tables still use the pre-reanalysis labels: a `Lichenysin`
+  column in `bgc_type_matrix.tsv`, `BGC_lipopeptide_type` in
+  `strain_metadata_all21.tsv` and `BGC_key` in `bgc_complete_table.tsv`.
+  `06_genomic_integration.R` relabels them `Surfactin-family` on read, so the
+  old name survives in those inputs and in the script, but in no output.
+
+## 6. Re-run, 2026-12-25
+
+Modules 02 to 07 were re-run end to end against the corrected data, then 09.
+The tables from modules 02, 04 and 05 changed where the exp11 correction feeds
+into them (descriptive statistics by salinity, the Bliss synergy table, which
+now covers 11 strains instead of 8, the module 04 pairwise tables and strain
+profiles, the cluster assignments and the per-strain classification) and have
+been updated. Modules 03, 06 and 09 reproduced their committed tables exactly.
+
+Two things had to be fixed for the scripts to run at all:
+
+- Recent versions of **mclust** export a `count()` that masks `dplyr::count()`,
+  which made modules 02 and 05 fail with "unimplemented type 'list'". The calls
+  are now written `dplyr::count()`.
+- `saveRDS()` does not create folders, so with `results/` untracked a fresh
+  clone failed at the first save. `00_config.R` now creates the output folders.
+
+## 7. The Qaidam versus marine p-value
+
+`06_genomic_integration.R` called `wilcox.test(..., exact = FALSE)` for this
+comparison, which gives the normal approximation with a continuity correction,
+p = 0.0376. With 14 Qaidam strains against 3 marine ones that approximation is
+not appropriate, and the manuscript reports the exact test: Mann-Whitney
+U = 38 (W = 4), p = 0.0324, which rounds to the p = 0.03 printed there. The
+script now runs the exact test, and `module06_environment_comparison.csv`
+carries the test, W, U and the p-value beside the medians so it can be checked.
+The BGC-positive versus BGC-negative test is unaffected: exact p = 0.0592 and
+approximate p = 0.0606 both round to the 0.06 the manuscript gives.
+
+## 8. Things still open
+
 - The raw Excel workbooks are still excluded by `.gitignore`.
-- Modules 02 to 07 have not been re-run end to end since these corrections; only
-  the four tables above were regenerated.
+- The pipeline that produces the WGS inputs is private, but its six derived
+  tables are now included under `data/wgs_inputs/` (about 96 KB, counts and
+  genome statistics only, no sequences), so modules 06 and 09 run from a clone.
+  The genomes behind them are public under BioProject PRJNA1575365.
+- `strain_metadata_all21.tsv` carries the per-genome `Contamination_pct` values
+  from the assembly QC. These are the numbers the manuscript's Table S1
+  contamination column should agree with.
+- No licence has been chosen, so nothing here is yet reusable by others.
